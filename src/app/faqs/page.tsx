@@ -11,6 +11,8 @@ import {
   FAQ_ITEMS,
 } from "@/data/faqsData";
 
+import PageHeroBanner from "@/components/PageHeroBanner";
+
 export default function FAQsPage() {
   const [selectedCategory, setSelectedCategory] = useState<
     typeof FAQ_CATEGORIES[number]
@@ -31,23 +33,30 @@ export default function FAQsPage() {
 
       <main className="flex-1 w-full bg-white">
         
-        {/* SECTION A — Minimal Hero */}
-        <section className="pt-32 pb-16 sm:pt-40 sm:pb-24 lg:pt-40 lg:pb-24 bg-white border-b border-[#0A3562]/10">
+        {/* Top Cinematic Hero Banner */}
+        <PageHeroBanner
+          pill="Information"
+          title="Patient Guidance &amp; FAQs"
+          imageSrc="/images/hero/faqs_banner.jpg"
+          imageAlt="State of the art surgical lights and medical guidance"
+        />
+
+        {/* SECTION A — Intro Overview */}
+        <section className="pt-16 pb-10 sm:pt-20 sm:pb-14 bg-white border-b border-[#0A3562]/10">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
             <div className="max-w-3xl">
-              <div className="flex items-center gap-3 mb-6">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
+              <div className="mb-4">
+                <span className="inline-block px-3.5 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3] text-[11px] font-bold tracking-wider uppercase">
                   Patient Guidance
                 </span>
-                <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
               </div>
 
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-[4rem] font-normal tracking-tight text-[#0A3562] leading-[1.1] mb-6 text-balance">
-                Questions, answered.
-              </h1>
+              <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#0A3562] leading-[1.14] mb-4 text-balance">
+                Frequently Asked Questions
+              </h2>
 
-              <p className="text-base sm:text-lg text-[#0A3562]/80 leading-relaxed font-normal max-w-xl">
-                Clear information to help you understand consultations, specialist care and your options.
+              <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed font-normal max-w-2xl">
+                Clear clinical answers to help you understand outpatient consultations, diagnostic scans, surgical recovery, and referral options.
               </p>
             </div>
           </div>

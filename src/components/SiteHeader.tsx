@@ -44,7 +44,7 @@ export default function SiteHeader() {
     { label: "Achievements", href: "/achievements" },
     { label: "FAQs", href: "/faqs" },
     { label: "Insights", href: "/blogs" },
-    { label: "Contact", href: "/#contact" },
+    { label: "Contact", href: "/contact" },
   ];
 
   return (
@@ -84,7 +84,7 @@ export default function SiteHeader() {
             {navLinks.map((link) => {
               const isActive =
                 pathname === link.href ||
-                (link.href !== "/#contact" && link.href !== "/" && pathname.startsWith(link.href));
+                (link.href !== "/" && pathname.startsWith(link.href));
 
               return (
                 <Link

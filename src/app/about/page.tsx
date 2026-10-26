@@ -5,6 +5,7 @@ import { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import PageHeroBanner from "@/components/PageHeroBanner";
 
 export const metadata: Metadata = {
   title: "About Mr Mohit Sethi | Consultant Orthopaedic Surgeon",
@@ -40,29 +41,36 @@ export default function AboutPage() {
 
       <main className="flex-1 w-full bg-white">
         
-        {/* SECTION A — Editorial Hero */}
-        <section className="relative pt-32 pb-20 sm:pt-40 sm:pb-28 lg:pt-40 lg:pb-32 bg-white overflow-hidden">
+        {/* Top Cinematic Hero Banner */}
+        <PageHeroBanner
+          pill="Biography"
+          title="Mr Mohit Sethi"
+          imageSrc="/images/hero/about_banner.jpg"
+          imageAlt="Medical consultation and diagnostic planning desk"
+        />
+
+        {/* SECTION A — Editorial Overview */}
+        <section className="relative py-16 sm:py-20 lg:py-24 bg-white overflow-hidden">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
               
-              {/* Left Column (approx 45%) */}
-              <div className="lg:col-span-6 xl:col-span-5 flex flex-col justify-start pt-6 sm:pt-10 lg:pt-16">
-                <div className="flex items-center gap-3 mb-6">
-                  <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
-                    About the Doctor
+              {/* Left Column */}
+              <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center">
+                <div className="mb-4">
+                  <span className="inline-block px-3.5 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3] text-[11px] font-bold tracking-wider uppercase">
+                    Clinical Excellence
                   </span>
-                  <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
                 </div>
 
-                <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.12] mb-6 text-balance">
-                  A commitment to better movement.
-                </h1>
+                <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#0A3562] leading-[1.14] mb-5 text-balance">
+                  A commitment to precision, innovation, and patient-focused surgical care.
+                </h2>
 
-                <p className="text-base sm:text-lg text-[#0A3562]/80 leading-relaxed font-normal mb-8 max-w-lg">
-                  I am a Consultant Orthopaedic Surgeon specialising in adult foot and ankle surgery, dedicated to helping patients overcome pain, restore mobility, and regain confidence in their movement.
+                <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed font-normal mb-7 max-w-xl">
+                  I am a Consultant Orthopaedic Surgeon specialising in adult foot and ankle surgery across Woodlands Hospital (Darlington) and the NHS. My clinical practice is dedicated to helping patients overcome pain, restore mobility, and regain confidence in their movement.
                 </p>
 
-                <div className="flex items-center gap-6 pt-4">
+                <div className="flex flex-wrap items-center gap-4 sm:gap-6 pt-1">
                   <Link
                     href="/#contact"
                     className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] transition-all shadow-xs"
@@ -80,18 +88,18 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              {/* Right Column (approx 55%): Large Authentic Doctor Portrait */}
-              <div className="lg:col-span-6 xl:col-span-7 flex justify-center lg:justify-end">
-                <div className="relative w-full max-w-[460px] lg:max-w-[500px] aspect-[4/5] rounded-2xl overflow-hidden shadow-sm bg-white border border-[#0A3562]/10">
+              {/* Right Column: Doctor Portrait (Properly framed, not cut off) */}
+              <div className="lg:col-span-6 xl:col-span-6 flex justify-center lg:justify-end">
+                <div className="relative w-full max-w-[380px] sm:max-w-[420px] aspect-[3.8/5] rounded-3xl overflow-hidden shadow-md bg-white border border-[#0A3562]/10">
                   <Image
-                    src="/images/editorial/about_surgeon.jpg"
-                    alt="Mr Mohit Sethi in clinic consultation"
+                    src="/images/editorial/hero_surgeon.jpg"
+                    alt="Mr Mohit Sethi — Consultant Orthopaedic Surgeon in clinic"
                     fill
                     priority
-                    sizes="(max-width: 768px) 100vw, 500px"
-                    className="object-cover object-center filter contrast-[1.02]"
+                    sizes="(max-width: 768px) 100vw, 420px"
+                    className="object-cover object-top filter contrast-[1.02]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A3562]/15 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A3562]/20 via-transparent to-transparent pointer-events-none" />
                 </div>
               </div>
 

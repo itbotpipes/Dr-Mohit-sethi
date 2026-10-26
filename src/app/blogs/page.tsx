@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import PageHeroBanner from "@/components/PageHeroBanner";
 import { BLOG_ARTICLES, BLOG_CATEGORIES, BlogArticle } from "@/data/blogsData";
 
 export default function BlogsPage() {
@@ -25,27 +26,13 @@ export default function BlogsPage() {
 
       <main className="flex-1 w-full bg-white">
         
-        {/* SECTION A — Editorial Hero */}
-        <section className="pt-32 pb-16 sm:pt-40 sm:pb-24 lg:pt-40 lg:pb-24 bg-white border-b border-[#0A3562]/10">
-          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            <div className="max-w-3xl">
-              <div className="flex items-center gap-3 mb-6">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
-                  Clinical Journal
-                </span>
-                <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
-              </div>
-
-              <h1 className="font-serif text-4xl sm:text-5xl lg:text-[4rem] font-normal tracking-tight text-[#0A3562] leading-[1.1] mb-6 text-balance">
-                Insights &amp; perspectives.
-              </h1>
-
-              <p className="text-base sm:text-lg text-[#0A3562]/80 leading-relaxed font-normal max-w-xl">
-                Thoughtful articles about foot and ankle health, orthopaedic care and informed treatment decisions.
-              </p>
-            </div>
-          </div>
-        </section>
+        {/* Top Cinematic Hero Banner */}
+        <PageHeroBanner
+          pill="Insights"
+          title="Publications &amp; Insights"
+          imageSrc="/images/hero/blogs_banner.jpg"
+          imageAlt="Medical research publications and orthopaedic insights"
+        />
 
         {/* SECTION D — Category Filtering Navigation */}
         <section className="bg-white border-b border-[#0A3562]/10">

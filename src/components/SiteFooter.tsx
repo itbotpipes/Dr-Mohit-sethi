@@ -14,19 +14,19 @@ export default function SiteFooter() {
     { label: "Achievements", href: "/achievements" },
     { label: "FAQs", href: "/faqs" },
     { label: "Insights", href: "/blogs" },
-    { label: "Contact", href: "/#contact" },
+    { label: "Contact", href: "/contact" },
   ];
 
   return (
     <>
-      <footer className="bg-[#0A3562] text-white py-12 sm:py-16 border-t border-[#0A3562]">
+      <footer className="bg-white text-[#0A3562] py-10 sm:py-12 border-t-2 border-[#038BA3]">
         <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
           
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             
             {/* Left: FAST Logo & Doctor Title */}
             <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
-              <Link href="#hero" className="relative h-12 w-auto aspect-[2.1/1] shrink-0 bg-white p-1 rounded-md">
+              <Link href="#hero" className="relative h-11 w-auto aspect-[2.1/1] shrink-0">
                 <Image
                   src="/logo.jpg"
                   alt="FAST - Foot & Ankle Surgery Teeside Logo"
@@ -35,13 +35,11 @@ export default function SiteFooter() {
                   className="object-contain"
                 />
               </Link>
-
-              
             </div>
 
             {/* Center: Clean Horizontal Navigation Links */}
             <nav
-              className="flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-xs sm:text-[13px] text-white/85"
+              className="flex flex-wrap items-center justify-center gap-6 sm:gap-8 text-xs sm:text-[13px] text-[#0A3562]/80 font-medium"
               aria-label="Footer Navigation"
             >
               {footerLinks.map((link) => (
@@ -56,9 +54,9 @@ export default function SiteFooter() {
             </nav>
 
             {/* Right: Copyright & Legal Modals */}
-            <div className="flex flex-col items-center md:items-end text-center md:text-right text-xs text-white/70 space-y-1.5">
+            <div className="flex flex-col items-center md:items-end text-center md:text-right text-xs text-[#0A3562]/70 space-y-1.5">
               <p>© 2024 Mr Mohit Sethi. All rights reserved.</p>
-              <div className="flex items-center gap-4 text-[11px] text-white/60">
+              <div className="flex items-center gap-4 text-[11px] text-[#0A3562]/60">
                 <button
                   type="button"
                   onClick={() => setLegalModalType("privacy")}

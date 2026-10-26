@@ -9,33 +9,33 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative pt-32 pb-16 sm:pt-36 sm:pb-20 lg:pt-36 lg:pb-24 bg-white overflow-hidden"
+      className="relative pt-24 pb-10 sm:pt-28 sm:pb-12 lg:pt-28 lg:pb-14 bg-white overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
           {/* Left Column: Calm Typography & Actions */}
-          <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-start pt-6 sm:pt-10 lg:pt-24">
+          <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center pt-4 sm:pt-6 lg:pt-10">
             {/* Serif Main Headline */}
-            <h1 className="font-serif text-5xl sm:text-6xl lg:text-[4.25rem] font-normal tracking-tight text-[#0A3562] leading-[1.08] mb-6">
+            <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.25rem] font-normal tracking-tight text-[#0A3562] leading-[1.1] mb-4">
               Movement
               <br />
               matters.
             </h1>
 
             {/* Teal accent line from logo */}
-            <div className="w-12 h-[2.5px] bg-[#038BA3] mb-6" aria-hidden="true" />
+            <div className="w-10 h-[2px] bg-[#038BA3] mb-4" aria-hidden="true" />
 
             {/* Short Supporting Description */}
-            <p className="text-base sm:text-lg text-[#0A3562]/80 leading-relaxed max-w-md mb-8 font-normal">
+            <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed max-w-md mb-6 font-normal">
               Expert orthopaedic care for a more active, healthier tomorrow.
             </p>
 
             {/* CTA Group */}
-            <div className="flex flex-wrap items-center gap-5 sm:gap-7 mb-14">
+            <div className="flex flex-wrap items-center gap-4 sm:gap-6 mb-8">
               <Link
                 href="#contact"
-                className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] active:scale-[0.99] transition-all shadow-xs"
+                className="inline-flex items-center gap-2 px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] active:scale-[0.99] transition-all shadow-xs"
               >
                 <span>Request an Appointment</span>
                 <ArrowRight className="w-4 h-4" />
@@ -50,12 +50,12 @@ export default function HeroSection() {
             </div>
 
             {/* 3 Small Minimal Supporting Trust Points */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 border-t border-[#0A3562]/10">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-[#0A3562]/10">
               {/* Trust Point 1 */}
-              <div className="flex items-start gap-3">
+              <div className="flex items-start gap-2.5">
                 <div className="mt-0.5 text-[#038BA3]">
                   <svg
-                    className="w-5 h-5"
+                    className="w-4 h-4"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -76,10 +76,10 @@ export default function HeroSection() {
               </div>
 
               {/* Trust Point 2 */}
-              <div className="flex items-start gap-3">
+              <div className="flex items-start gap-2.5">
                 <div className="mt-0.5 text-[#038BA3]">
                   <svg
-                    className="w-5 h-5"
+                    className="w-4 h-4"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -100,10 +100,10 @@ export default function HeroSection() {
               </div>
 
               {/* Trust Point 3 */}
-              <div className="flex items-start gap-3">
+              <div className="flex items-start gap-2.5">
                 <div className="mt-0.5 text-[#038BA3]">
                   <svg
-                    className="w-5 h-5"
+                    className="w-4 h-4"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -126,14 +126,14 @@ export default function HeroSection() {
           </div>
 
           {/* Right Column: Doctor Portrait */}
-          <div className="lg:col-span-6 xl:col-span-6 flex justify-center lg:justify-end pt-0 -mt-2 sm:-mt-4 lg:-mt-8 xl:-mt-10">
-            <div className="relative w-full max-w-[380px] lg:max-w-[440px] xl:max-w-[470px] aspect-[3.6/5] rounded-2xl overflow-hidden shadow-sm bg-white border border-[#0A3562]/10">
+          <div className="lg:col-span-6 xl:col-span-6 flex justify-center lg:justify-end">
+            <div className="relative w-full max-w-[320px] sm:max-w-[360px] lg:max-w-[380px] xl:max-w-[400px] aspect-[3.8/5] rounded-2xl overflow-hidden shadow-sm bg-white border border-[#0A3562]/10">
               <Image
                 src="/images/editorial/hero_surgeon.jpg"
                 alt="Mr Mohit Sethi — Consultant Orthopaedic Surgeon"
                 fill
                 priority
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 540px"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 420px"
                 className="object-cover object-top filter contrast-[1.02]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0A3562]/15 via-transparent to-transparent pointer-events-none" />
