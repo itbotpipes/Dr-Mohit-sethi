@@ -128,9 +128,6 @@ export default function BlogsPage() {
             <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
               
               <div className="max-w-xl mb-12">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-2">
-                  Archive
-                </span>
                 <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#0A3562] tracking-tight">
                   Further educational articles.
                 </h3>

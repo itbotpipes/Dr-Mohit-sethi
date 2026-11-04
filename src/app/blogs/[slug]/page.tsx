@@ -6,7 +6,7 @@ import { Metadata } from "next";
 import { ArrowLeft, ArrowRight, ShieldAlert, BookOpen } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
-import { BLOG_ARTICLES, BlogArticle } from "@/data/blogsData";
+import { BLOG_ARTICLES } from "@/data/blogsData";
 
 export const instant = false;
 
@@ -238,9 +238,6 @@ export default async function BlogPostPage({ params }: PageProps) {
         {/* Consultation Closing CTA */}
         <section className="py-20 sm:py-24 bg-[#0A3562] text-white">
           <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-3">
-              Consultation
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-normal tracking-tight text-white mb-5">
               Discuss your symptoms with a specialist.
             </h2>

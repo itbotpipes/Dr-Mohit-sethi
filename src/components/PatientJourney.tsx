@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { MotionFade } from "@/components/MotionWrappers";
 
 export default function PatientJourney() {
   return (
@@ -16,15 +17,7 @@ export default function PatientJourney() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
           {/* Left Column: Heading & Concise Narrative */}
-          <div className="lg:col-span-5 flex flex-col justify-center">
-            {/* Eyebrow Label */}
-            <div className="flex items-center gap-3 mb-6">
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
-                Patient Care
-              </span>
-              <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
-            </div>
-
+          <MotionFade className="lg:col-span-5 flex flex-col justify-center" delay={0.1}>
             {/* Serif Heading */}
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-normal tracking-tight text-white leading-[1.15] mb-6 text-balance">
               More than treatment.
@@ -36,10 +29,10 @@ export default function PatientJourney() {
             <p className="text-base sm:text-lg text-white/85 leading-relaxed font-light max-w-md">
               I believe in working closely with every patient, combining expertise with understanding, to achieve the best possible outcomes together.
             </p>
-          </div>
+          </MotionFade>
 
           {/* Right Column: Arched Scenic Visual (Hiker Looking over Lake) */}
-          <div className="lg:col-span-7 flex justify-center lg:justify-end">
+          <MotionFade className="lg:col-span-7 flex justify-center lg:justify-end" delay={0.25} yOffset={32}>
             <div className="relative w-full max-w-2xl">
               
               {/* Outer decorative subtle arc line in logo teal */}
@@ -63,7 +56,7 @@ export default function PatientJourney() {
               </div>
 
             </div>
-          </div>
+          </MotionFade>
 
         </div>
       </div>

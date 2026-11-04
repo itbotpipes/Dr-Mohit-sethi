@@ -2,6 +2,7 @@
 
 import React from "react";
 import { GraduationCap, BookOpen } from "lucide-react";
+import { MotionFade, MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappers";
 
 export default function ProfessionalAffiliations() {
   return (
@@ -10,24 +11,18 @@ export default function ProfessionalAffiliations() {
       className="py-24 sm:py-32 lg:py-36 bg-white border-t border-[#0A3562]/10"
     >
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-        {/* Eyebrow Label */}
-        <div className="flex items-center gap-3 mb-6">
-          <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
-            Credentials
-          </span>
-          <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
-        </div>
-
         {/* Section Heading */}
-        <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-14 text-balance">
-          Recognised. Respected. Committed.
-        </h2>
+        <MotionFade delay={0.1}>
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-14 text-balance">
+            Recognised. Respected. Committed.
+          </h2>
+        </MotionFade>
 
         {/* 4 Collegiate Memberships in a Clean Horizontal Row */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12 pb-14 border-b border-[#0A3562]/10">
+        <MotionStaggerGroup className="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12 pb-14 border-b border-[#0A3562]/10">
           
           {/* 1. Royal College of Surgeons of Edinburgh */}
-          <div className="flex items-center gap-3.5 group">
+          <MotionStaggerItem className="flex items-center gap-3.5 group">
             <div className="w-12 h-12 shrink-0 flex items-center justify-center text-[#0A3562]">
               <svg className="w-10 h-10 text-[#0A3562]" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.2">
                 <path d="M24 4L10 10v12c0 11.5 6 18.5 14 22 8-3.5 14-10.5 14-22V10L24 4z" />
@@ -46,10 +41,10 @@ export default function ProfessionalAffiliations() {
                 of Edinburgh
               </p>
             </div>
-          </div>
+          </MotionStaggerItem>
 
           {/* 2. British Orthopaedic Association */}
-          <div className="flex items-center gap-3.5 group">
+          <MotionStaggerItem className="flex items-center gap-3.5 group">
             <div className="w-12 h-12 shrink-0 flex items-center justify-center text-[#0A3562]">
               <svg className="w-10 h-10 text-[#0A3562]" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.2">
                 <rect x="8" y="8" width="32" height="32" rx="4" />
@@ -69,10 +64,10 @@ export default function ProfessionalAffiliations() {
                 Association
               </p>
             </div>
-          </div>
+          </MotionStaggerItem>
 
           {/* 3. British Foot & Ankle Society */}
-          <div className="flex items-center gap-3.5 group">
+          <MotionStaggerItem className="flex items-center gap-3.5 group">
             <div className="w-12 h-12 shrink-0 flex items-center justify-center text-[#0A3562]">
               <svg className="w-10 h-10 text-[#0A3562]" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="1.2">
                 <path d="M26 8c-4 0-8 6-8 12 0 6 3 10 3 16 0 3 1.5 5 3 5s3-2 3-5c0-6 3-10 3-16 0-6-4-12-8-12z" fill="#038BA3" fillOpacity="0.15" />
@@ -93,10 +88,10 @@ export default function ProfessionalAffiliations() {
                 BOFAS Member
               </p>
             </div>
-          </div>
+          </MotionStaggerItem>
 
           {/* 4. British Medical Association */}
-          <div className="flex items-center gap-3.5 group">
+          <MotionStaggerItem className="flex items-center gap-3.5 group">
             <div className="w-12 h-12 shrink-0 flex items-center justify-center text-[#0A3562]">
               <div className="w-10 h-10 rounded-full border-2 border-[#0A3562] flex items-center justify-center font-serif font-bold text-base text-[#0A3562]">
                 BMA
@@ -113,15 +108,15 @@ export default function ProfessionalAffiliations() {
                 National Member
               </p>
             </div>
-          </div>
+          </MotionStaggerItem>
 
-        </div>
+        </MotionStaggerGroup>
 
         {/* 2 Supporting Blocks Beneath Divider */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 pt-12">
+        <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 pt-12">
           
           {/* Block 1: Clinical Trainer */}
-          <div className="flex items-start gap-4">
+          <MotionStaggerItem className="flex items-start gap-4">
             <div className="w-10 h-10 rounded-full bg-white border border-[#038BA3]/30 flex items-center justify-center shrink-0 text-[#038BA3] shadow-2xs">
               <GraduationCap className="w-5 h-5" />
             </div>
@@ -133,10 +128,10 @@ export default function ProfessionalAffiliations() {
                 Training the next generation of orthopaedic surgeons through clinical mentorship and surgical fellowships.
               </p>
             </div>
-          </div>
+          </MotionStaggerItem>
 
           {/* Block 2: Research Contributions */}
-          <div className="flex items-start gap-4">
+          <MotionStaggerItem className="flex items-start gap-4">
             <div className="w-10 h-10 rounded-full bg-white border border-[#038BA3]/30 flex items-center justify-center shrink-0 text-[#038BA3] shadow-2xs">
               <BookOpen className="w-5 h-5" />
             </div>
@@ -148,9 +143,9 @@ export default function ProfessionalAffiliations() {
                 Contributing to advancing clinical knowledge, surgical outcomes, and evidence-based foot and ankle care.
               </p>
             </div>
-          </div>
+          </MotionStaggerItem>
 
-        </div>
+        </MotionStaggerGroup>
 
       </div>
     </section>

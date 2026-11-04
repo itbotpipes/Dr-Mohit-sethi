@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { MotionFade, MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappers";
 
 export default function HeroSection() {
   return (
@@ -15,7 +16,7 @@ export default function HeroSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
           {/* Left Column: Calm Typography & Actions */}
-          <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center pt-4 sm:pt-6 lg:pt-10">
+          <MotionFade className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center pt-4 sm:pt-6 lg:pt-10" delay={0.05} yOffset={20}>
             {/* Serif Main Headline */}
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.25rem] font-normal tracking-tight text-[#0A3562] leading-[1.1] mb-4">
               Movement
@@ -50,9 +51,9 @@ export default function HeroSection() {
             </div>
 
             {/* 3 Small Minimal Supporting Trust Points */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-[#0A3562]/10">
+            <MotionStaggerGroup className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-[#0A3562]/10">
               {/* Trust Point 1 */}
-              <div className="flex items-start gap-2.5">
+              <MotionStaggerItem className="flex items-start gap-2.5">
                 <div className="mt-0.5 text-[#038BA3]">
                   <svg
                     className="w-4 h-4"
@@ -73,10 +74,10 @@ export default function HeroSection() {
                     Restoring mobility
                   </p>
                 </div>
-              </div>
+              </MotionStaggerItem>
 
               {/* Trust Point 2 */}
-              <div className="flex items-start gap-2.5">
+              <MotionStaggerItem className="flex items-start gap-2.5">
                 <div className="mt-0.5 text-[#038BA3]">
                   <svg
                     className="w-4 h-4"
@@ -97,10 +98,10 @@ export default function HeroSection() {
                     Getting you back to what you love
                   </p>
                 </div>
-              </div>
+              </MotionStaggerItem>
 
               {/* Trust Point 3 */}
-              <div className="flex items-start gap-2.5">
+              <MotionStaggerItem className="flex items-start gap-2.5">
                 <div className="mt-0.5 text-[#038BA3]">
                   <svg
                     className="w-4 h-4"
@@ -120,13 +121,13 @@ export default function HeroSection() {
                     Personalised, evidence-based care
                   </p>
                 </div>
-              </div>
-            </div>
+              </MotionStaggerItem>
+            </MotionStaggerGroup>
 
-          </div>
+          </MotionFade>
 
           {/* Right Column: Doctor Portrait */}
-          <div className="lg:col-span-6 xl:col-span-6 flex justify-center lg:justify-end">
+          <MotionFade className="lg:col-span-6 xl:col-span-6 flex justify-center lg:justify-end" delay={0.2} yOffset={32}>
             <div className="relative w-full max-w-[320px] sm:max-w-[360px] lg:max-w-[380px] xl:max-w-[400px] aspect-[3.8/5] rounded-2xl overflow-hidden shadow-sm bg-white border border-[#0A3562]/10">
               <Image
                 src="/images/editorial/hero_surgeon.jpg"
@@ -138,7 +139,7 @@ export default function HeroSection() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0A3562]/15 via-transparent to-transparent pointer-events-none" />
             </div>
-          </div>
+          </MotionFade>
 
         </div>
       </div>

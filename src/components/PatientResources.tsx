@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { MotionFade } from "@/components/MotionWrappers";
 
 interface ConditionInfo {
   id: string;
@@ -118,15 +119,8 @@ export default function PatientResources() {
       <div className="lg:sticky lg:top-[84px] lg:h-[calc(100vh-84px)] flex flex-col justify-center py-20 lg:py-0">
         <div className="max-w-7xl w-full mx-auto px-6 sm:px-10 lg:px-12 my-auto">
           
-          {/* Eyebrow Label with Scroll Progress Indicator */}
-          <div className="flex items-center justify-between mb-6">
-            <div className="flex items-center gap-3">
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
-                Patient Information
-              </span>
-              <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
-            </div>
-
+          {/* Scroll Progress Indicator */}
+          <div className="flex items-center justify-end mb-6">
             <div className="hidden lg:flex items-center gap-2 text-[11px] font-medium text-[#0A3562]/60">
               <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] animate-pulse" />
               <span>Scroll down to explore conditions</span>
@@ -138,7 +132,7 @@ export default function PatientResources() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             
             {/* Left Column: Heading & Subtitle */}
-            <div className="lg:col-span-4 flex flex-col justify-center">
+            <MotionFade className="lg:col-span-4 flex flex-col justify-center" delay={0.1}>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-5 text-balance">
                 Understand
                 <br />
@@ -147,7 +141,7 @@ export default function PatientResources() {
               <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal">
                 Clear, reliable information to help you make informed decisions about your care.
               </p>
-            </div>
+            </MotionFade>
 
             {/* Center Column: Medical Illustration */}
             <div className="lg:col-span-4 flex justify-center">

@@ -46,9 +46,7 @@ export default function FAQsPage() {
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
             <div className="max-w-3xl">
               <div className="mb-4">
-                <span className="inline-block px-3.5 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3] text-[11px] font-bold tracking-wider uppercase">
-                  Patient Guidance
-                </span>
+                
               </div>
 
               <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#0A3562] leading-[1.14] mb-4 text-balance">
@@ -98,9 +96,6 @@ export default function FAQsPage() {
               
               {/* Left Column (approx 30% - col-span-4) */}
               <div className="lg:col-span-4 lg:sticky lg:top-28">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-2">
-                  Category
-                </span>
                 <h2 className="font-serif text-2xl sm:text-3xl font-normal text-[#0A3562] mb-4">
                   {selectedCategory}
                 </h2>
@@ -166,9 +161,6 @@ export default function FAQsPage() {
         {/* SECTION D — Final Enquiry CTA */}
         <section className="py-20 sm:py-28 bg-[#0A3562] text-white">
           <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-3">
-              Help &amp; Enquiries
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white mb-6">
               Still have a question?
             </h2>

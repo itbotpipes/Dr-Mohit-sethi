@@ -2,10 +2,11 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Metadata } from "next";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, CheckCircle2, MapPin, Building2 } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PageHeroBanner from "@/components/PageHeroBanner";
+import { MotionFade, MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappers";
 
 export const metadata: Metadata = {
   title: "About Mr Mohit Sethi | Consultant Orthopaedic Surgeon",
@@ -14,24 +15,48 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  const credentials = [
+  const clinicalPillars = [
     {
-      year: "2011",
-      title: "Orthopaedic Specialty Training & Gold Medal",
+      number: "01",
+      title: "Attentive Diagnostic Acumen",
       description:
-        "Completed rigorous postgraduate orthopaedic surgical residency with highest honors, awarded the Gold Medal for clinical and academic distinction.",
+        "Every assessment begins with attentive listening to understand your pain, mobility limitations, and lifestyle goals, complemented by meticulous biomechanical examination and weight-bearing imaging.",
+      highlight: "Unhurried, thorough evaluation",
     },
     {
-      year: "2019",
-      title: "Master of Surgery (MCh Ortho)",
+      number: "02",
+      title: "Joint Preservation First",
       description:
-        "Edge Hill University, United Kingdom. Deepened academic surgical rigor, biomechanical research, and evidence-based clinical methodologies.",
+        "Surgical intervention is recommended only when appropriate. Non-operative pathways—including targeted physiotherapy, custom orthotics, and guided joint injections—are thoroughly explored first.",
+      highlight: "Conservative care prioritised",
     },
     {
-      year: "2022",
-      title: "Advanced Foot & Ankle Fellowship",
+      number: "03",
+      title: "Precision Anatomic Reconstruction",
       description:
-        "Completed intensive UK subspecialist fellowship in complex deformity reconstruction, tendon preservation, and adult joint replacement.",
+        "When surgery is indicated, modern evidence-based techniques—from corrective osteotomies to joint replacements—are tailored to achieve lasting structural alignment and early functional recovery.",
+      highlight: "Evidence-based surgical precision",
+    },
+  ];
+
+  const consultationStages = [
+    {
+      step: "Step 01",
+      title: "In-Depth Consultation & History",
+      description:
+        "A dedicated outpatient appointment to discuss the timeline of your symptoms, daily impact, and past therapies in a calm, unhurried clinical environment.",
+    },
+    {
+      step: "Step 02",
+      title: "Diagnostic Imaging & Clinical Review",
+      description:
+        "Careful review of weight-bearing radiographs, MRI scans, or ultrasound imaging, explained clearly in plain English without medical jargon.",
+    },
+    {
+      step: "Step 03",
+      title: "Tailored Management Pathway",
+      description:
+        "Collaborative agreement on a personalized treatment plan, detailing expected recovery milestones, rehabilitation support, and long-term outcomes.",
     },
   ];
 
@@ -39,9 +64,9 @@ export default function AboutPage() {
     <>
       <SiteHeader />
 
-      <main className="flex-1 w-full bg-white">
+      <main className="flex-1 w-full bg-white overflow-hidden">
         
-        {/* Top Cinematic Hero Banner */}
+        {/* Top Cinematic Hero Banner (Protected) */}
         <PageHeroBanner
           pill="Biography"
           title="Mr Mohit Sethi"
@@ -49,209 +74,328 @@ export default function AboutPage() {
           imageAlt="Medical consultation and diagnostic planning desk"
         />
 
-        {/* SECTION A — Editorial Overview */}
-        <section className="relative py-16 sm:py-20 lg:py-24 bg-white overflow-hidden">
+        {/* SECTION 01 — A commitment to precision and care */}
+        <section className="py-12 sm:py-16 lg:py-20 bg-white">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               
-              {/* Left Column */}
-              <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center">
-                <div className="mb-4">
-                  <span className="inline-block px-3.5 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3] text-[11px] font-bold tracking-wider uppercase">
-                    Clinical Excellence
-                  </span>
-                </div>
-
-                <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#0A3562] leading-[1.14] mb-5 text-balance">
-                  A commitment to precision, innovation, and patient-focused surgical care.
+              {/* Left Column (~52%) */}
+              <MotionFade className="lg:col-span-7 flex flex-col justify-center" delay={0.1}>
+                <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-4 text-balance">
+                  A commitment to
+                  <br />
+                  precision and care.
                 </h2>
 
-                <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed font-normal mb-7 max-w-xl">
-                  I am a Consultant Orthopaedic Surgeon specialising in adult foot and ankle surgery across Woodlands Hospital (Darlington) and the NHS. My clinical practice is dedicated to helping patients overcome pain, restore mobility, and regain confidence in their movement.
+                <div className="w-10 h-[2.5px] bg-[#038BA3] mb-6" aria-hidden="true" />
+
+                <p className="text-base sm:text-lg text-[#0A3562]/80 leading-relaxed font-normal max-w-xl">
+                  Consultant Orthopaedic Surgeon specialising in foot and ankle surgery, with over 15 years of experience in the UK and internationally.
                 </p>
+              </MotionFade>
 
-                <div className="flex flex-wrap items-center gap-4 sm:gap-6 pt-1">
-                  <Link
-                    href="/#contact"
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] transition-all shadow-xs"
-                  >
-                    <span>Request a Consultation</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-
-                  <a
-                    href="#philosophy"
-                    className="text-xs sm:text-sm font-medium text-[#0A3562] hover:text-[#038BA3] underline underline-offset-4 decoration-[#038BA3]/40 transition-colors"
-                  >
-                    Read philosophy ↓
-                  </a>
-                </div>
-              </div>
-
-              {/* Right Column: Doctor Portrait (Properly framed, not cut off) */}
-              <div className="lg:col-span-6 xl:col-span-6 flex justify-center lg:justify-end">
-                <div className="relative w-full max-w-[380px] sm:max-w-[420px] aspect-[3.8/5] rounded-3xl overflow-hidden shadow-md bg-white border border-[#0A3562]/10">
+              {/* Right Column (~48%): Anatomical Model Visual */}
+              <MotionFade className="lg:col-span-5 flex justify-center lg:justify-end" delay={0.25} yOffset={32}>
+                <div className="relative w-full max-w-[480px] aspect-[4/3] rounded-2xl overflow-hidden shadow-xs bg-white border border-[#0A3562]/10 transition-transform duration-700 hover:scale-[1.01]">
                   <Image
-                    src="/images/editorial/hero_surgeon.jpg"
-                    alt="Mr Mohit Sethi — Consultant Orthopaedic Surgeon in clinic"
+                    src="/images/editorial/foot_anatomical_model.jpg"
+                    alt="Anatomical model of a human foot and ankle on consultation desk"
                     fill
                     priority
-                    sizes="(max-width: 768px) 100vw, 420px"
-                    className="object-cover object-top filter contrast-[1.02]"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A3562]/20 via-transparent to-transparent pointer-events-none" />
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </section>
-
-        {/* SECTION B — Personal Philosophy */}
-        <section id="philosophy" className="py-24 sm:py-32 bg-white border-t border-[#0A3562]/10">
-          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            
-            <div className="max-w-3xl mb-12">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
-                  Clinical Philosophy
-                </span>
-                <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
-              </div>
-
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-6 text-balance">
-                Care begins with understanding.
-              </h2>
-            </div>
-
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-              {/* Left Column: Natural Editorial Image */}
-              <div className="lg:col-span-5 order-2 lg:order-1">
-                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-[#0A3562]/10 shadow-xs">
-                  <Image
-                    src="/images/editorial/foot_walking.jpg"
-                    alt="Restoring active, natural foot movement"
-                    fill
-                    sizes="(max-width: 768px) 100vw, 450px"
+                    sizes="(max-width: 1024px) 100vw, 480px"
                     className="object-cover object-center"
                   />
                 </div>
-              </div>
+              </MotionFade>
 
-              {/* Right Column: Statement & Narrative */}
-              <div className="lg:col-span-7 order-1 lg:order-2 space-y-6">
-                <blockquote className="font-serif italic text-xl sm:text-2xl text-[#0A3562] leading-relaxed border-l-2 border-[#038BA3] pl-6 py-1">
-                  &ldquo;My approach is centred on unhurried, personalised care—combining evidence-based medicine with a genuine focus on each individual&apos;s goals and lifestyle.&rdquo;
-                </blockquote>
-
-                <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal">
-                  Foot and ankle conditions significantly influence independence, occupational performance, and athletic participation. Effective management begins not with generic protocols, but with attentive listening, meticulous diagnostic evaluation, and an open discussion comparing conservative therapy with surgical options.
-                </p>
-
-                <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal">
-                  Whether addressing a long-standing bunion deformity, chronic sports instability, or severe joint arthritis, treatment is structured around what matters most to you.
-                </p>
-              </div>
             </div>
+          </div>
+        </section>
+
+        {/* SECTION 02 — Editorial Statement Panel ("Care begins with understanding.") */}
+        <section className="pb-20 sm:pb-28 lg:pb-32 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            <MotionFade delay={0.15}>
+              <div className="bg-white rounded-2xl border border-[#0A3562]/10 p-8 sm:p-12 lg:p-14 shadow-2xs">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                  
+                  {/* Left Column (~45%) */}
+                  <div className="lg:col-span-5 flex flex-col justify-center">
+                    <h3 className="font-serif text-2xl sm:text-3xl lg:text-[2.25rem] font-normal tracking-tight text-[#0A3562] leading-[1.18]">
+                      Care begins with
+                      <br />
+                      understanding.
+                    </h3>
+                    <div className="w-8 h-[2px] bg-[#038BA3] mt-3" aria-hidden="true" />
+                  </div>
+
+                  {/* Right Column (~55%): Concise Narrative with Hairline Divider */}
+                  <div className="lg:col-span-7 flex items-center lg:border-l lg:border-[#0A3562]/15 lg:pl-10">
+                    <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed font-normal">
+                      I believe in a personalised, evidence-based approach &mdash; listening carefully, explaining options clearly and creating a treatment plan around each individual&apos;s needs.
+                    </p>
+                  </div>
+
+                </div>
+              </div>
+            </MotionFade>
+          </div>
+        </section>
+
+        {/* SECTION 03 — Core Clinical Principles (Enriched Detail) */}
+        <section className="pb-20 sm:pb-28 lg:pb-32 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            
+            <MotionFade className="max-w-2xl mb-12" delay={0.1}>
+              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
+                Foundations of patient-focused orthopaedic practice.
+              </h2>
+            </MotionFade>
+
+            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+              {clinicalPillars.map((pillar) => (
+                <MotionStaggerItem
+                  key={pillar.number}
+                  className="p-8 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs hover:border-[#038BA3]/30 transition-all flex flex-col justify-between"
+                >
+                  <div className="space-y-4">
+                    <span className="font-sans text-2xl font-bold text-[#038BA3] tracking-tight block">
+                      {pillar.number}
+                    </span>
+                    <h3 className="text-lg font-bold text-[#0A3562] leading-snug">
+                      {pillar.title}
+                    </h3>
+                    <p className="text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                      {pillar.description}
+                    </p>
+                  </div>
+                  <div className="pt-6 mt-6 border-t border-[#0A3562]/10 flex items-center gap-2 text-xs font-semibold text-[#038BA3]">
+                    <CheckCircle2 className="w-4 h-4 shrink-0" />
+                    <span>{pillar.highlight}</span>
+                  </div>
+                </MotionStaggerItem>
+              ))}
+            </MotionStaggerGroup>
 
           </div>
         </section>
 
-        {/* SECTION C — Professional Background */}
-        <section className="py-24 sm:py-32 bg-white border-t border-[#0A3562]/10">
+        {/* SECTION 04 — Specialist expertise with a global perspective */}
+        <section className="pb-20 sm:pb-24 lg:pb-28 bg-white">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-              
-              {/* Left Column: Large Refined Statement */}
-              <div className="lg:col-span-5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-4">
-                  Surgical Career
-                </span>
-                <p className="font-serif text-2xl sm:text-3xl lg:text-[2.25rem] font-normal tracking-tight text-[#0A3562] leading-[1.25]">
-                  Over 15 years dedicated to surgical excellence in orthopaedics across the UK and internationally.
-                </p>
-              </div>
+            <MotionFade delay={0.1}>
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+                {/* Left: Heading (~50%) */}
+                <div className="lg:col-span-6">
+                  <h2 className="font-serif text-2xl sm:text-3xl lg:text-[2.35rem] font-normal tracking-tight text-[#0A3562] leading-[1.2] text-balance">
+                    Specialist expertise
+                    <br />
+                    with a global perspective.
+                  </h2>
+                </div>
 
-              {/* Right Column: Two Concise Biography Paragraphs */}
-              <div className="lg:col-span-7 space-y-5 text-base sm:text-lg text-[#0A3562]/80 leading-relaxed font-normal">
-                <p>
-                  Mr Mohit Sethi is a Consultant Orthopaedic Surgeon with dedicated subspecialist expertise in adult foot and ankle surgery. He has worked as a consultant in the United Kingdom and internationally, delivering compassionate, precision-driven surgical and non-surgical care.
-                </p>
-                <p>
-                  His clinical practice is based at <strong className="text-[#0A3562] font-semibold">Woodlands Hospital</strong> in Darlington for private and insured patients, alongside his consultant elective and trauma commitments at the <strong className="text-[#0A3562] font-semibold">University Hospital of North Tees and Hartlepool NHS Foundation Trust</strong>.
-                </p>
-              </div>
-
-            </div>
-
-          </div>
-        </section>
-
-        {/* SECTION D — Selected Qualifications */}
-        <section className="py-24 sm:py-32 bg-white border-t border-[#0A3562]/10">
-          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14">
-              <div>
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-2">
-                  Distinctions
-                </span>
-                <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight">
-                  Selected qualifications.
-                </h2>
-              </div>
-
-              <Link
-                href="/achievements"
-                className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#038BA3] hover:text-[#0A3562] transition-colors"
-              >
-                <span>Explore the full professional journey</span>
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </Link>
-            </div>
-
-            {/* Minimalist Editorial Composition (Not generic cards) */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 pt-6 border-t border-[#0A3562]/10">
-              {credentials.map((cred) => (
-                <div key={cred.year} className="space-y-3">
-                  <span className="font-serif text-2xl font-normal text-[#038BA3] block">
-                    {cred.year}
-                  </span>
-                  <h3 className="text-base sm:text-lg font-bold text-[#0A3562] leading-snug">
-                    {cred.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
-                    {cred.description}
+                {/* Right: Paragraph (~50%) */}
+                <div className="lg:col-span-6">
+                  <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed font-normal">
+                    A Consultant Orthopaedic Surgeon based at Woodlands Hospital, Darlington and the University Hospital of North Tees and Hartlepool, I focus on the assessment and treatment of a wide range of foot and ankle conditions.
                   </p>
                 </div>
+              </div>
+            </MotionFade>
+          </div>
+        </section>
+
+        {/* SECTION 05 — Practice Locations & Hospital Affiliations (Enriched Detail) */}
+        <section className="pb-20 sm:pb-28 lg:pb-32 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            
+            <MotionFade className="max-w-2xl mb-12" delay={0.1}>
+              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
+                Where Mr Mohit Sethi practises.
+              </h2>
+            </MotionFade>
+
+            <MotionStaggerGroup className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+              
+              {/* Location 1: Woodlands Hospital */}
+              <MotionStaggerItem className="p-8 sm:p-10 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs hover:border-[#038BA3]/40 transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="w-10 h-10 rounded-full bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center shrink-0">
+                      <MapPin className="w-5 h-5" />
+                    </div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3]">
+                      Private &amp; Insured
+                    </span>
+                  </div>
+
+                  <h3 className="text-xl font-bold text-[#0A3562]">
+                    Woodlands Hospital
+                  </h3>
+                  <p className="text-xs text-[#038BA3] font-semibold uppercase tracking-wider">
+                    Darlington · Circle Health Group
+                  </p>
+                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal pt-2">
+                    Consultant Orthopaedic practice offering private and medical-insured outpatient consultations, dedicated foot and ankle surgery sessions, onsite MRI and CT scanning, and specialized physiotherapy suites.
+                  </p>
+                </div>
+
+                <div className="pt-6 mt-6 border-t border-[#0A3562]/10 flex items-center justify-between text-xs text-[#0A3562]/70">
+                  <span>Self-pay &amp; all major UK insurers accepted</span>
+                  <Link href="/contact" className="font-bold text-[#038BA3] hover:text-[#0A3562] transition-colors">
+                    Book clinic →
+                  </Link>
+                </div>
+              </MotionStaggerItem>
+
+              {/* Location 2: NHS Trust */}
+              <MotionStaggerItem className="p-8 sm:p-10 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs hover:border-[#0A3562]/30 transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="w-10 h-10 rounded-full bg-[#0A3562]/10 text-[#0A3562] flex items-center justify-center shrink-0">
+                      <Building2 className="w-5 h-5" />
+                    </div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#0A3562]/10 text-[#0A3562]">
+                      NHS Foundation Trust
+                    </span>
+                  </div>
+
+                  <h3 className="text-xl font-bold text-[#0A3562]">
+                    University Hospital of North Tees
+                  </h3>
+                  <p className="text-xs text-[#0A3562]/70 font-semibold uppercase tracking-wider">
+                    Stockton-on-Tees &amp; Hartlepool
+                  </p>
+                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal pt-2">
+                    Subspecialist consultant practice managing elective adult foot and ankle reconstruction alongside complex trauma services, active clinical audit, and training the next generation of UK orthopaedic surgeons.
+                  </p>
+                </div>
+
+                <div className="pt-6 mt-6 border-t border-[#0A3562]/10 flex items-center justify-between text-xs text-[#0A3562]/70">
+                  <span>Referrals via GP and NHS e-Referral Service</span>
+                  <span className="font-medium text-[#0A3562]/60">NHS Referral</span>
+                </div>
+              </MotionStaggerItem>
+
+            </MotionStaggerGroup>
+
+          </div>
+        </section>
+
+        {/* SECTION 06 — The Patient Consultation Pathway (Enriched Detail) */}
+        <section className="pb-20 sm:pb-28 lg:pb-32 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            
+            <MotionFade className="max-w-2xl mb-12" delay={0.1}>
+              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
+                What to expect during your consultation.
+              </h2>
+            </MotionFade>
+
+            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {consultationStages.map((stage) => (
+                <MotionStaggerItem
+                  key={stage.step}
+                  className="p-8 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs hover:border-[#038BA3]/30 transition-all space-y-4"
+                >
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3] text-[11px] font-bold uppercase tracking-wider">
+                    {stage.step}
+                  </span>
+                  <h3 className="text-lg font-bold text-[#0A3562] leading-snug">
+                    {stage.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                    {stage.description}
+                  </p>
+                </MotionStaggerItem>
               ))}
+            </MotionStaggerGroup>
+
+          </div>
+        </section>
+
+        {/* SECTION 07 — Selected Qualifications */}
+        <section className="pb-24 sm:pb-32 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            <MotionFade delay={0.1}>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-0 pt-6 border-t border-[#0A3562]/10">
+                
+                {/* 2011 */}
+                <div className="lg:col-span-3 lg:border-r lg:border-[#0A3562]/15 lg:pr-8">
+                  <span className="font-sans text-2xl sm:text-3xl font-bold text-[#0A3562] tracking-tight block mb-2">
+                    2011
+                  </span>
+                  <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                    Orthopaedic training
+                    <br />
+                    with a Gold Medal
+                  </p>
+                </div>
+
+                {/* 2019 */}
+                <div className="lg:col-span-3 lg:border-r lg:border-[#0A3562]/15 lg:px-8">
+                  <span className="font-sans text-2xl sm:text-3xl font-bold text-[#0A3562] tracking-tight block mb-2">
+                    2019
+                  </span>
+                  <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                    MCh Orthopaedics
+                    <br />
+                    Edge Hill University
+                  </p>
+                </div>
+
+                {/* 2022 */}
+                <div className="lg:col-span-3 lg:border-r lg:border-[#0A3562]/15 lg:px-8">
+                  <span className="font-sans text-2xl sm:text-3xl font-bold text-[#0A3562] tracking-tight block mb-2">
+                    2022
+                  </span>
+                  <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                    Advanced Foot &amp; Ankle
+                    <br />
+                    Fellowship (UK)
+                  </p>
+                </div>
+
+                {/* Link */}
+                <div className="lg:col-span-3 lg:pl-8 flex items-center pt-2 lg:pt-0">
+                  <Link
+                    href="/achievements"
+                    className="group inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-[#0A3562] hover:text-[#038BA3] transition-colors"
+                  >
+                    <span className="leading-snug">
+                      Explore the full
+                      <br />
+                      professional journey
+                    </span>
+                    <ArrowRight className="w-4 h-4 text-[#038BA3] transition-transform group-hover:translate-x-1" />
+                  </Link>
+                </div>
+
+              </div>
+            </MotionFade>
+          </div>
+        </section>
+
+        {/* SECTION 08 — Consultation CTA (Protected) */}
+        <MotionFade delay={0.1}>
+          <section className="py-20 sm:py-28 bg-[#0A3562] text-white">
+            <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white mb-6">
+                Care tailored to your needs.
+              </h2>
+              <p className="text-base sm:text-lg text-white/80 leading-relaxed font-light mb-8 max-w-xl mx-auto">
+                Book a consultation to discuss your foot or ankle condition and explore suitable treatment options in a calm, unhurried setting.
+              </p>
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-white hover:text-[#0A3562] transition-all shadow-xs"
+              >
+                <span>Request an Appointment</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
-
-          </div>
-        </section>
-
-        {/* SECTION E — Closing CTA */}
-        <section className="py-20 sm:py-28 bg-[#0A3562] text-white">
-          <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-3">
-              Consultation
-            </span>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white mb-6">
-              Care tailored to your needs.
-            </h2>
-            <p className="text-base sm:text-lg text-white/80 leading-relaxed font-light mb-8 max-w-xl mx-auto">
-              Book a consultation to discuss your foot or ankle condition and explore suitable treatment options in a calm, unhurried setting.
-            </p>
-            <Link
-              href="/#contact"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-white hover:text-[#0A3562] transition-all shadow-xs"
-            >
-              <span>Request an Appointment</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </section>
+          </section>
+        </MotionFade>
 
       </main>
 

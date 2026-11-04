@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { ArrowRight, Send, CheckCircle2 } from "lucide-react";
+import { MotionFade } from "@/components/MotionWrappers";
 
 export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
@@ -40,14 +41,7 @@ export default function ContactSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
           {/* Left Column: Heading, Subtitle & Email Secretary Button */}
-          <div className="lg:col-span-7 flex flex-col justify-center">
-            {/* NEXT STEP Pill */}
-            <div className="inline-block mb-5">
-              <span className="px-3.5 py-1 rounded-full border border-[#038BA3]/50 bg-[#038BA3]/15 text-white text-[11px] font-semibold uppercase tracking-[0.16em]">
-                Next Step
-              </span>
-            </div>
-
+          <MotionFade className="lg:col-span-7 flex flex-col justify-center" delay={0.1}>
             {/* Main Headline */}
             <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-white tracking-tight leading-[1.12] mb-4 text-balance">
               Ready to discuss
@@ -70,10 +64,10 @@ export default function ContactSection() {
                 <Send className="w-3.5 h-3.5" />
               </a>
             </div>
-          </div>
+          </MotionFade>
 
           {/* Right Column: Compact White Form Card */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+          <MotionFade className="lg:col-span-5 flex justify-center lg:justify-end" delay={0.25} yOffset={28}>
             <div className="w-full max-w-[420px] bg-white rounded-3xl p-6 sm:p-7 shadow-2xl text-[#0A3562]">
               {!submitted ? (
                 <>
@@ -167,7 +161,7 @@ export default function ContactSection() {
                 </div>
               )}
             </div>
-          </div>
+          </MotionFade>
 
         </div>
       </div>

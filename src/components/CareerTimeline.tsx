@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+import { MotionFade } from "@/components/MotionWrappers";
 
 interface Milestone {
   year: string;
@@ -132,15 +133,8 @@ export default function CareerTimeline() {
       <div className="lg:sticky lg:top-[84px] lg:h-[calc(100vh-84px)] flex flex-col justify-center py-20 lg:py-0">
         <div className="max-w-7xl w-full mx-auto px-6 sm:px-10 lg:px-12 my-auto">
           
-          {/* Eyebrow Label with Scroll Progress Hint */}
-          <div className="flex items-center justify-between mb-6">
-            <div className="flex items-center gap-3">
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3]">
-                Professional Journey
-              </span>
-              <div className="w-8 h-[2px] bg-[#038BA3]" aria-hidden="true" />
-            </div>
-
+          {/* Scroll Progress Hint */}
+          <div className="flex items-center justify-end mb-6">
             <div className="hidden lg:flex items-center gap-2 text-[11px] font-medium text-[#0A3562]/60">
               <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] animate-pulse" />
               <span>Scroll down to navigate milestones</span>
@@ -151,14 +145,14 @@ export default function CareerTimeline() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
             
             {/* Left Column: Heading & Subtitle */}
-            <div className="lg:col-span-4 flex flex-col justify-start">
+            <MotionFade className="lg:col-span-4 flex flex-col justify-start" delay={0.1}>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-5 text-balance">
                 A commitment to excellence.
               </h2>
               <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal">
                 My journey has been shaped by world-class training, leading institutions and a continual focus on advancing patient care.
               </p>
-            </div>
+            </MotionFade>
 
             {/* Right Column: Interactive Horizontal Timeline & Detail Card */}
             <div className="lg:col-span-8 flex flex-col">

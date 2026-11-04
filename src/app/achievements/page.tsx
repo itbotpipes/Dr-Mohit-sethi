@@ -2,10 +2,11 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Metadata } from "next";
-import { ArrowRight, GraduationCap, BookOpen, ShieldCheck } from "lucide-react";
+import { ArrowRight, GraduationCap, FileText, ShieldCheck, Stethoscope } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PageHeroBanner from "@/components/PageHeroBanner";
+import { MotionFade, MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappers";
 
 export const metadata: Metadata = {
   title: "Professional Achievements | Mr Mohit Sethi",
@@ -14,74 +15,119 @@ export const metadata: Metadata = {
 };
 
 export default function AchievementsPage() {
+  const credibilityStats = [
+    {
+      metric: "15+",
+      label: "Years in Orthopaedics",
+      detail: "UK & international consultant practice",
+    },
+    {
+      metric: "Gold Medal",
+      label: "Postgraduate Distinction",
+      detail: "Conferred for surgical residency excellence",
+    },
+    {
+      metric: "MCh Orth",
+      label: "Master of Surgery",
+      detail: "Edge Hill University, United Kingdom",
+    },
+    {
+      metric: "FRCS",
+      label: "Specialist Register",
+      detail: "GMC Trauma & Orthopaedic Surgery",
+    },
+  ];
+
   const milestones = [
     {
       year: "2006",
-      tag: "Medical Degree",
-      title: "Undergraduate Medical Graduation (MBBS)",
-      description:
-        "Graduated with comprehensive undergraduate medical and surgical degrees (MBBS), establishing an unyielding foundation in applied surgical anatomy, patient care, and foundational diagnostic acumen.",
-      image: "/images/journey/edge-hill.jpg",
-      imageAlt: "Medical Education Facility",
+      title: "Medical Graduation",
+      description: "Completed medical graduation in India.",
     },
     {
       year: "2011",
-      tag: "Residency Distinction",
-      title: "Orthopaedic Specialty Training & Gold Medal",
+      title: "Orthopaedic Training",
       description:
-        "Completed rigorous full-time postgraduate orthopaedic surgical residency. Honoured with the prestigious Gold Medal for outstanding clinical performance and exceptional academic standing.",
-      image: "/images/credentials/colonnade.jpg",
-      imageAlt: "Collegiate Medical Hall",
+        "Completed orthopaedic training and received a Gold Medal for exceptional academic and clinical performance.",
     },
     {
       year: "2019",
-      tag: "Postgraduate Degree",
-      title: "Master of Surgery (MCh Ortho), Edge Hill University",
+      title: "MCh Orthopaedics",
       description:
-        "Awarded Master of Surgery (MCh) in Orthopaedics in the United Kingdom, focusing on advanced biomechanical research methodologies, critical appraisal of clinical trials, and evidence-based surgical reconstruction.",
-      image: "/images/journey/edge-hill.jpg",
-      imageAlt: "Edge Hill University Campus, UK",
+        "Awarded MCh in Orthopaedics (UK) from Edge Hill University, with a focus on advanced surgical practice.",
     },
     {
       year: "2022",
-      tag: "Subspecialist Training",
-      title: "Advanced Foot & Ankle Fellowship, United Kingdom",
+      title: "Foot & Ankle Fellowship",
       description:
-        "Completed dedicated subspecialist clinical fellowship in adult foot and ankle surgery across NHS tertiary centres, mastering complex deformity correction, tendon preservation, arthroscopy, and total joint replacement.",
-      image: "/images/editorial/contact_hospital.jpg",
-      imageAlt: "Specialist Surgical Centre, UK",
+        "Advanced fellowship training in Foot & Ankle Surgery in the UK, refining expertise in complex foot and ankle conditions.",
     },
     {
       year: "2024",
-      tag: "Consultant Recognition",
-      title: "UK Specialist Register Recognition following FRCS",
+      title: "Specialist Recognition",
+      description: "Listed on the GMC Specialist Register following FRCS.",
+    },
+  ];
+
+  const fellowshipAreas = [
+    {
+      title: "Complex Deformity Reconstruction",
       description:
-        "Formal admission to the General Medical Council (GMC) Specialist Register in Trauma & Orthopaedic Surgery following intercollegiate FRCS qualification, marking recognition as a fully qualified specialist in the UK.",
-      image: "/images/journey/uk-fellowship.jpg",
-      imageAlt: "Modern Healthcare Facility",
+        "Comprehensive training in modern corrective osteotomies, structural bunion correction, pes planus (flatfoot) reconstruction, and joint-sparing deformity realignment.",
+      tags: ["Hallux Valgus", "Flatfoot Deformities", "Realignment"],
+    },
+    {
+      title: "Joint Preservation & Arthroplasty",
+      description:
+        "Dedicated mastery of cartilage preservation techniques, first metatarsophalangeal (MTP) joint replacement for hallux rigidus, and midfoot & hindfoot fusion procedures.",
+      tags: ["Big Toe Joint Replacement", "Arthritis", "Joint Fusion"],
+    },
+    {
+      title: "Sports Ligament & Ankle Arthroscopy",
+      description:
+        "Advanced keyhole arthroscopic evaluation of ankle impingement, lateral ligament stabilization (Broström-Gould), and Achilles tendon repair and rehabilitation.",
+      tags: ["Ankle Arthroscopy", "Ligament Tears", "Achilles Repair"],
+    },
+  ];
+
+  const governanceStandards = [
+    {
+      title: "Patient-Reported Outcomes (PROMs)",
+      description:
+        "Systematic clinical audit and functional outcome tracking, verifying patient satisfaction, mobility restoration, and lasting pain relief.",
+    },
+    {
+      title: "GMC Revalidation & Royal College CPD",
+      description:
+        "Adherence to continuous medical education, annual appraisals, and evidence-based surgical guidelines set by the Royal Colleges.",
+    },
+    {
+      title: "Multidisciplinary Care Integration",
+      description:
+        "Collaborative partnerships with specialist musculoskeletal radiologists, expert physiotherapists, and custom orthotists.",
     },
   ];
 
   const memberships = [
     {
+      role: "Fellow",
       name: "Royal College of Surgeons of Edinburgh",
-      role: "Collegiate Fellow (FRCS)",
-      description: "Upholding surgical governance, clinical excellence, and lifelong professional standards.",
+      detail: "FRCS (Trauma & Orthopaedics)",
     },
     {
+      role: "Member",
       name: "British Orthopaedic Association",
-      role: "Full Member (BOA)",
-      description: "The national representative body for trauma and orthopaedic surgeons across the United Kingdom.",
+      detail: "Advancing UK orthopaedic surgery",
     },
     {
-      name: "British Foot and Ankle Society",
-      role: "Member (BOFAS)",
-      description: "Dedicated subspecialty society advancing standards in reconstructive foot and ankle surgery.",
+      role: "Specialist Member",
+      name: "British Foot & Ankle Society",
+      detail: "National subspecialist society (BOFAS)",
     },
     {
+      role: "Member",
       name: "British Medical Association",
-      role: "Member (BMA)",
-      description: "Active national standing within the UK medical professional association.",
+      detail: "Professional surgical standing (BMA)",
     },
   ];
 
@@ -89,9 +135,9 @@ export default function AchievementsPage() {
     <>
       <SiteHeader />
 
-      <main className="flex-1 w-full bg-white">
+      <main className="flex-1 w-full bg-white overflow-hidden">
         
-        {/* Top Cinematic Hero Banner */}
+        {/* Top Cinematic Hero Banner (Protected) */}
         <PageHeroBanner
           pill="Milestones"
           title="Achievements & Media"
@@ -99,212 +145,301 @@ export default function AchievementsPage() {
           imageAlt="State of the art surgical hospital theatre"
         />
 
-        {/* SECTION A — Excellence & Innovation Overview */}
-        <section className="pt-16 pb-12 sm:pt-20 sm:pb-16 bg-white border-b border-[#0A3562]/10">
+        {/* SECTION 01 — Credibility Metrics Bar (Enriched) */}
+        <section className="py-12 sm:py-16 bg-white border-b border-[#0A3562]/10">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            <div className="max-w-3xl">
-              <div className="mb-4">
-                <span className="inline-block px-3.5 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3] text-[11px] font-bold tracking-wider uppercase">
-                  Professional Milestones
-                </span>
-              </div>
-
-              <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tight text-[#0A3562] leading-[1.14] mb-5 text-balance">
-                Excellence &amp; Innovation
-              </h2>
-
-              <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed font-normal max-w-2xl">
-                A surgical journey marked by postgraduate academic distinction, a distinguished Gold Medal residency, Master of Surgery (MCh Ortho) research, and advanced subspecialist foot and ankle fellowships across the United Kingdom.
-              </p>
-            </div>
+            <MotionStaggerGroup className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0">
+              {credibilityStats.map((item, index) => (
+                <MotionStaggerItem
+                  key={item.label}
+                  className={`flex flex-col justify-center ${
+                    index !== 0 ? "lg:border-l lg:border-[#0A3562]/15 lg:pl-8" : ""
+                  } ${index !== credibilityStats.length - 1 ? "lg:pr-8" : ""}`}
+                >
+                  <span className="font-sans text-2xl sm:text-3xl lg:text-[2rem] font-bold text-[#0A3562] tracking-tight leading-tight mb-2">
+                    {item.metric}
+                  </span>
+                  <p className="text-xs sm:text-sm font-semibold text-[#0A3562] leading-snug">
+                    {item.label}
+                  </p>
+                  <p className="text-xs text-[#0A3562]/65 leading-relaxed mt-1">
+                    {item.detail}
+                  </p>
+                </MotionStaggerItem>
+              ))}
+            </MotionStaggerGroup>
           </div>
         </section>
 
-        {/* SECTION B — Signature Professional Timeline (Spacious Vertical Progression) */}
-        <section className="py-24 sm:py-32 bg-white">
+        {/* SECTION 02 — Excellence & Innovation (The Curated Timeline + Colonnade Image) */}
+        <section className="py-10 sm:py-12 lg:py-14 bg-white">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
             
-            <div className="max-w-2xl mb-16">
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-2">
-                Milestones
-              </span>
-              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight">
-                Chronology of professional development.
+            <MotionFade delay={0.1}>
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-2.5">
+                Excellence &amp; Innovation.
               </h2>
-            </div>
 
-            {/* Alternating Editorial Milestone Flow */}
-            <div className="space-y-20 lg:space-y-28 relative">
-              {/* Subtle background progression line */}
-              <div className="hidden lg:block absolute left-1/2 top-4 bottom-4 w-[1px] bg-[#0A3562]/10 -translate-x-1/2 pointer-events-none" />
+              <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal max-w-2xl mb-8 lg:mb-10">
+                A surgical journey marked by postgraduate academic distinction, advanced training and a continued commitment to better outcomes.
+              </p>
+            </MotionFade>
 
-              {milestones.map((item, index) => {
-                const isEven = index % 2 === 0;
-
-                return (
-                  <div
-                    key={item.year}
-                    className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center"
-                  >
-                    {/* Left side on desktop */}
-                    <div
-                      className={`lg:col-span-6 ${
-                        isEven ? "lg:text-right order-2 lg:order-1" : "order-2 lg:order-2 lg:col-start-7"
-                      }`}
+            {/* Grid Layout: Timeline Left (approx 65%), Architectural Image Right (approx 35%) */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+              
+              {/* Left Column: Curated Vertical Timeline */}
+              <div className="lg:col-span-8">
+                <div className="relative pl-6 sm:pl-8 border-l border-[#0A3562]/20 space-y-5 sm:space-y-6">
+                  {milestones.map((item, idx) => (
+                    <MotionFade
+                      key={item.year}
+                      delay={0.1 + idx * 0.06}
+                      className="relative flex flex-col sm:flex-row sm:items-start gap-1.5 sm:gap-6"
                     >
-                      <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#038BA3] block mb-1">
-                        {item.tag}
-                      </span>
-                      <span className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] block mb-3">
+                      {/* Timeline Circular Marker */}
+                      <div
+                        className="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3 h-3 rounded-full border-2 border-[#0A3562]/40 bg-white transition-colors duration-300 hover:border-[#038BA3]"
+                        aria-hidden="true"
+                      />
+
+                      {/* Year */}
+                      <span className="font-sans text-2xl sm:text-[1.65rem] font-bold text-[#0A3562] tracking-tight w-20 sm:w-24 shrink-0 leading-none">
                         {item.year}
                       </span>
-                      <h3 className="text-xl sm:text-2xl font-bold text-[#0A3562] leading-snug mb-3">
-                        {item.title}
-                      </h3>
-                      <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal max-w-lg inline-block">
-                        {item.description}
-                      </p>
-                    </div>
 
-                    {/* Right side / image on desktop */}
-                    <div
-                      className={`lg:col-span-5 ${
-                        isEven
-                          ? "order-1 lg:order-2 lg:col-start-8"
-                          : "order-1 lg:order-1 lg:col-start-2"
-                      }`}
-                    >
-                      <div className="relative aspect-[16/10] sm:aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-[#0A3562]/10 shadow-xs">
-                        <Image
-                          src={item.image}
-                          alt={item.imageAlt}
-                          fill
-                          sizes="(max-width: 768px) 100vw, 420px"
-                          className="object-cover object-center"
-                        />
+                      {/* Content */}
+                      <div className="flex-1 space-y-0.5">
+                        <h3 className="text-base font-bold text-[#0A3562] leading-snug">
+                          {item.title}
+                        </h3>
+                        <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                          {item.description}
+                        </p>
                       </div>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-
-          </div>
-        </section>
-
-        {/* SECTION C — Professional Memberships */}
-        <section className="py-24 sm:py-32 bg-white border-t border-[#0A3562]/10">
-          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            
-            <div className="max-w-xl mb-14">
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-2">
-                Standing
-              </span>
-              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight">
-                Collegiate memberships.
-              </h2>
-            </div>
-
-            {/* Typography-Led 2-Column Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 pt-6 border-t border-[#0A3562]/10">
-              {memberships.map((org) => (
-                <div key={org.name} className="space-y-2 border-b border-[#0A3562]/10 pb-6">
-                  <div className="flex items-center justify-between gap-4">
-                    <h3 className="text-lg sm:text-xl font-bold text-[#0A3562]">
-                      {org.name}
-                    </h3>
-                    <span className="text-xs font-semibold text-[#038BA3] shrink-0">
-                      {org.role}
-                    </span>
-                  </div>
-                  <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
-                    {org.description}
-                  </p>
+                    </MotionFade>
+                  ))}
                 </div>
-              ))}
+              </div>
+
+              {/* Right Column: Architectural Supporting Image */}
+              <MotionFade className="lg:col-span-4 flex justify-center lg:justify-end" delay={0.25} yOffset={24}>
+                <div className="relative w-full max-w-[320px] sm:max-w-[360px] aspect-[3.2/4.1] rounded-2xl overflow-hidden shadow-xs bg-white border border-[#0A3562]/10 transition-transform duration-700 hover:scale-[1.01]">
+                  <Image
+                    src="/images/credentials/colonnade.jpg"
+                    alt="Classical academic medical colonnade"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 360px"
+                    className="object-cover object-center filter contrast-[1.02]"
+                  />
+                </div>
+              </MotionFade>
+
             </div>
 
           </div>
         </section>
 
-        {/* SECTION D — Teaching and Research */}
-        <section className="py-24 sm:py-32 bg-white border-t border-[#0A3562]/10">
+        {/* SECTION 03 — Subspecialist Fellowship Mastery (Enriched Detail) */}
+        <section className="pb-20 sm:pb-28 lg:pb-32 bg-white">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
             
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-              
-              {/* Left Column: Heading Statement */}
-              <div className="lg:col-span-5">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-3">
-                  Academic Focus
-                </span>
-                <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] leading-tight mb-4">
-                  Sharing knowledge.
-                  <br />
-                  Advancing care.
-                </h2>
-                <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal">
-                  Surgical education and ongoing clinical evaluation are central to modern orthopaedic practice, ensuring the next generation of surgeons maintain the highest standard of patient care.
+            <MotionFade className="max-w-2xl mb-12" delay={0.1}>
+              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
+                Advanced subspecialist surgical expertise.
+              </h2>
+            </MotionFade>
+
+            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+              {fellowshipAreas.map((area) => (
+                <MotionStaggerItem
+                  key={area.title}
+                  className="p-8 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs hover:border-[#038BA3]/30 transition-all flex flex-col justify-between"
+                >
+                  <div className="space-y-4">
+                    <div className="w-10 h-10 rounded-full bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center">
+                      <Stethoscope className="w-5 h-5" />
+                    </div>
+                    <h3 className="text-lg font-bold text-[#0A3562] leading-snug">
+                      {area.title}
+                    </h3>
+                    <p className="text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                      {area.description}
+                    </p>
+                  </div>
+
+                  <div className="pt-6 mt-6 border-t border-[#0A3562]/10 flex flex-wrap gap-2">
+                    {area.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-white border border-[#0A3562]/10 text-[#0A3562]/80"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </MotionStaggerItem>
+              ))}
+            </MotionStaggerGroup>
+
+          </div>
+        </section>
+
+        {/* SECTION 04 — Professional Memberships (Horizontal Credential Ribbon) */}
+        <section className="py-14 sm:py-16 border-t border-[#0A3562]/10 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            <MotionFade delay={0.1}>
+              <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#0A3562]/10">
+                <div>
+                  <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#0A3562] tracking-tight">
+                    Professional memberships.
+                  </h3>
+                </div>
+                <p className="text-xs sm:text-sm text-[#0A3562]/70 max-w-md">
+                  Active fellow and specialist member of leading British surgical collegiate bodies.
                 </p>
               </div>
 
-              {/* Right Column: Two Concise Topics */}
-              <div className="lg:col-span-7 space-y-8">
+              {/* 4 Clean Membership Credential Cards */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-6">
+                {memberships.map((item) => (
+                  <div
+                    key={item.name}
+                    className="p-5 rounded-xl border border-[#0A3562]/10 bg-white hover:border-[#038BA3]/30 transition-all flex flex-col justify-between"
+                  >
+                    <div>
+                      <span className="text-[11px] font-bold tracking-wider text-[#038BA3] uppercase block mb-1">
+                        {item.role}
+                      </span>
+                      <h4 className="text-sm font-bold text-[#0A3562] leading-snug">
+                        {item.name}
+                      </h4>
+                    </div>
+                    <p className="text-xs text-[#0A3562]/65 mt-3 pt-3 border-t border-[#0A3562]/8">
+                      {item.detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </MotionFade>
+          </div>
+        </section>
+
+        {/* SECTION 05 — Sharing Knowledge, Advancing Care (Editorial Feature Showcase) */}
+        <section className="py-16 sm:py-22 border-t border-[#0A3562]/10 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+              
+              {/* Left Column: Narrative Context */}
+              <MotionFade className="lg:col-span-5" delay={0.1}>
+                <h3 className="font-serif text-3xl sm:text-4xl font-normal tracking-tight text-[#0A3562] leading-[1.18] mb-4">
+                  Sharing knowledge.
+                  <br />
+                  Advancing care.
+                </h3>
+                <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal">
+                  Dedicated to elevating surgical standards through active clinical tutoring, surgical mentoring, and contributing to ongoing orthopaedic research.
+                </p>
+              </MotionFade>
+
+              {/* Right Column: 2 Visual Feature Cards */}
+              <MotionStaggerGroup className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
                 
                 {/* Topic 1 */}
-                <div className="p-8 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs space-y-3">
-                  <div className="w-10 h-10 rounded-full bg-white border border-[#038BA3]/30 flex items-center justify-center text-[#038BA3]">
-                    <GraduationCap className="w-5 h-5" />
+                <MotionStaggerItem className="p-7 rounded-2xl border border-[#0A3562]/10 bg-white shadow-2xs hover:border-[#038BA3]/40 transition-all flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="w-11 h-11 rounded-xl bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center">
+                      <GraduationCap className="w-5 h-5" strokeWidth={1.75} />
+                    </div>
+                    <h4 className="text-base font-bold text-[#0A3562] leading-snug">
+                      Clinical Education
+                    </h4>
+                    <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                      Accredited trainer involved in teaching and supervising junior doctors and surgical trainees across the NHS.
+                    </p>
                   </div>
-                  <h3 className="text-lg font-bold text-[#0A3562]">
-                    Clinical Education &amp; Surgical Mentorship
-                  </h3>
-                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal">
-                    As an accredited clinical trainer, Mr Sethi actively teaches, supervises, and assesses core trainees and higher specialty surgical registrars within regional UK orthopaedic programmes.
-                  </p>
-                </div>
+                  <div className="pt-4 mt-6 border-t border-[#0A3562]/8 flex items-center gap-2 text-xs font-semibold text-[#038BA3]">
+                    <span>Accredited Surgical Trainer</span>
+                  </div>
+                </MotionStaggerItem>
 
                 {/* Topic 2 */}
-                <div className="p-8 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs space-y-3">
-                  <div className="w-10 h-10 rounded-full bg-white border border-[#038BA3]/30 flex items-center justify-center text-[#038BA3]">
-                    <BookOpen className="w-5 h-5" />
+                <MotionStaggerItem className="p-7 rounded-2xl border border-[#0A3562]/10 bg-white shadow-2xs hover:border-[#038BA3]/40 transition-all flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="w-11 h-11 rounded-xl bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center">
+                      <FileText className="w-5 h-5" strokeWidth={1.75} />
+                    </div>
+                    <h4 className="text-base font-bold text-[#0A3562] leading-snug">
+                      Research &amp; Publications
+                    </h4>
+                    <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                      Active contributor to multiple peer-reviewed orthopaedic research publications and registry audits.
+                    </p>
                   </div>
-                  <h3 className="text-lg font-bold text-[#0A3562]">
-                    Research &amp; Clinical Audit Contributions
-                  </h3>
-                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal">
-                    Contributor to peer-reviewed orthopaedic publications and regional clinical audits, evaluating patient-reported outcome measures (PROMs) and surgical techniques in foot and ankle care.
-                  </p>
-                </div>
+                  <div className="pt-4 mt-6 border-t border-[#0A3562]/8 flex items-center gap-2 text-xs font-semibold text-[#038BA3]">
+                    <span>Peer-Reviewed Contributor</span>
+                  </div>
+                </MotionStaggerItem>
 
-              </div>
+              </MotionStaggerGroup>
 
             </div>
+          </div>
+        </section>
+
+        {/* SECTION 06 — Clinical Quality & Surgical Governance (Enriched Detail) */}
+        <section className="pb-20 sm:pb-28 lg:pb-32 bg-white">
+          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+            
+            <MotionFade className="max-w-2xl mb-12" delay={0.1}>
+              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
+                Rigorous clinical governance and patient safety.
+              </h2>
+            </MotionFade>
+
+            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {governanceStandards.map((item) => (
+                <MotionStaggerItem
+                  key={item.title}
+                  className="p-8 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs hover:border-[#038BA3]/30 transition-all space-y-3"
+                >
+                  <div className="w-9 h-9 rounded-full bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center">
+                    <ShieldCheck className="w-4 h-4" />
+                  </div>
+                  <h3 className="text-base font-bold text-[#0A3562] leading-snug">
+                    {item.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+                    {item.description}
+                  </p>
+                </MotionStaggerItem>
+              ))}
+            </MotionStaggerGroup>
 
           </div>
         </section>
 
-        {/* SECTION E — Closing CTA */}
-        <section className="py-20 sm:py-28 bg-[#0A3562] text-white">
-          <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
-            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#038BA3] block mb-3">
-              Practice Enquiries
-            </span>
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white mb-6">
-              Connect with Mr Mohit Sethi.
-            </h2>
-            <p className="text-base sm:text-lg text-white/80 leading-relaxed font-light mb-8 max-w-xl mx-auto">
-              Enquire regarding outpatient consultations across Woodlands Hospital Darlington and NHS North Tees.
-            </p>
-            <Link
-              href="/#contact"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-white hover:text-[#0A3562] transition-all shadow-xs"
-            >
-              <span>Request a Consultation</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </section>
+        {/* SECTION 07 — Closing CTA (Protected) */}
+        <MotionFade delay={0.1}>
+          <section className="py-20 sm:py-28 bg-[#0A3562] text-white">
+            <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white mb-6">
+                Connect with Mr Mohit Sethi.
+              </h2>
+              <p className="text-base sm:text-lg text-white/80 leading-relaxed font-light mb-8 max-w-xl mx-auto">
+                Enquire regarding outpatient consultations across Woodlands Hospital Darlington and NHS North Tees.
+              </p>
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-white hover:text-[#0A3562] transition-all shadow-xs"
+              >
+                <span>Request a Consultation</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </section>
+        </MotionFade>
 
       </main>
 
