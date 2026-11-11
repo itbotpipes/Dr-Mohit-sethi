@@ -3,9 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
-import { ArrowLeft, ArrowRight, ShieldAlert, BookOpen } from "lucide-react";
+import { ArrowLeft, ShieldAlert, BookOpen } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import ContactSection from "@/components/ContactSection";
 import { BLOG_ARTICLES } from "@/data/blogsData";
 
 export const instant = false;
@@ -235,24 +236,8 @@ export default async function BlogPostPage({ params }: PageProps) {
           </section>
         )}
 
-        {/* Consultation Closing CTA */}
-        <section className="py-20 sm:py-24 bg-[#0A3562] text-white">
-          <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
-            <h2 className="font-serif text-3xl sm:text-4xl font-normal tracking-tight text-white mb-5">
-              Discuss your symptoms with a specialist.
-            </h2>
-            <p className="text-base text-white/80 leading-relaxed font-light mb-8 max-w-lg mx-auto">
-              If you are experiencing persistent foot or ankle discomfort, arrange a clinical consultation for an accurate diagnostic review and tailored management plan.
-            </p>
-            <Link
-              href="/#contact"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-white hover:text-[#0A3562] transition-all shadow-xs"
-            >
-              <span>Request an Appointment</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </section>
+        {/* Consultation Closing CTA (Same as Home Page) */}
+        <ContactSection />
 
       </main>
 

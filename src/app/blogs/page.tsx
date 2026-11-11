@@ -7,6 +7,7 @@ import { ArrowRight } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PageHeroBanner from "@/components/PageHeroBanner";
+import ContactSection from "@/components/ContactSection";
 import { BLOG_ARTICLES, BLOG_CATEGORIES, BlogArticle } from "@/data/blogsData";
 
 export default function BlogsPage() {
@@ -184,6 +185,9 @@ export default function BlogsPage() {
             </div>
           </section>
         )}
+
+        {/* Closing Consultation CTA (Same as Home Page) */}
+        <ContactSection />
 
       </main>
 

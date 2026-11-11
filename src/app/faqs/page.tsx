@@ -1,8 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import {
@@ -12,6 +11,7 @@ import {
 } from "@/data/faqsData";
 
 import PageHeroBanner from "@/components/PageHeroBanner";
+import ContactSection from "@/components/ContactSection";
 
 export default function FAQsPage() {
   const [selectedCategory, setSelectedCategory] = useState<
@@ -158,24 +158,8 @@ export default function FAQsPage() {
           </div>
         </section>
 
-        {/* SECTION D — Final Enquiry CTA */}
-        <section className="py-20 sm:py-28 bg-[#0A3562] text-white">
-          <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 text-center">
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight text-white mb-6">
-              Still have a question?
-            </h2>
-            <p className="text-base sm:text-lg text-white/80 leading-relaxed font-light mb-8 max-w-xl mx-auto">
-              If your question is not covered here, please get in touch with Mr Sethi&apos;s administrative team. We will be pleased to assist with outpatient appointments and clinical pathways.
-            </p>
-            <Link
-              href="/#contact"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-white hover:text-[#0A3562] transition-all shadow-xs"
-            >
-              <span>Get in Touch</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </section>
+        {/* SECTION D — Final Consultation CTA (Same as Home Page) */}
+        <ContactSection />
 
       </main>
 

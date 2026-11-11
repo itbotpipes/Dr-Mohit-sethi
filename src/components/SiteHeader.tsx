@@ -105,7 +105,7 @@ export default function SiteHeader() {
           {/* Right Action: Pill Button in Logo Teal */}
           <div className="flex items-center gap-4">
             <Link
-              href="/#contact"
+              href="/book-appointment"
               className="hidden sm:inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] active:scale-[0.99] transition-all shadow-xs"
             >
               <span>Request an appointment</span>
@@ -178,7 +178,7 @@ export default function SiteHeader() {
 
             <div className="pt-6 border-t border-[#0A3562]/10 space-y-3">
               <Link
-                href="/#contact"
+                href="/book-appointment"
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full text-xs font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] transition-all text-center"
               >
