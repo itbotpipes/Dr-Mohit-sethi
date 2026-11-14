@@ -26,12 +26,12 @@ export default function SiteFooter() {
             
             {/* Left: FAST Logo & Doctor Title */}
             <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
-              <Link href="#hero" className="relative h-11 w-auto aspect-[2.1/1] shrink-0">
+              <Link href="#hero" className="relative h-11 sm:h-12 w-auto aspect-[2.28/1] shrink-0 transition-opacity hover:opacity-90">
                 <Image
-                  src="/logo.jpg"
+                  src="/images/fast-logo.png"
                   alt="FAST - Foot & Ankle Surgery Teeside Logo"
                   fill
-                  sizes="120px"
+                  sizes="180px"
                   className="object-contain"
                 />
               </Link>

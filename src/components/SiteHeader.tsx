@@ -50,27 +50,26 @@ export default function SiteHeader() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 h-[84px] transition-all duration-300 flex items-center ${
-          isScrolled
-            ? "bg-white/95 backdrop-blur-md border-b border-[#0A3562]/10 shadow-xs"
-            : "bg-white/90 backdrop-blur-xs border-b border-[#0A3562]/5"
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 h-[84px] transition-all duration-300 flex items-center ${isScrolled
+          ? "bg-white/95 backdrop-blur-md border-b border-[#0A3562]/10 shadow-xs"
+          : "bg-white/90 backdrop-blur-xs border-b border-[#0A3562]/5"
+          }`}
       >
         <div className="max-w-7xl w-full mx-auto px-6 sm:px-10 lg:px-12 flex items-center justify-between">
-          
+
           {/* FAST Logo */}
           <Link
             href="/"
             className="group flex items-center focus:outline-hidden"
             aria-label="FAST — Foot & Ankle Surgery Teeside"
           >
-            <div className="relative h-11 sm:h-12 w-auto aspect-[2.2/1] shrink-0 transition-opacity hover:opacity-90">
+            <div className="relative h-10 sm:h-11 lg:h-12 w-auto aspect-[2.28/1] shrink-0 transition-opacity hover:opacity-90">
               <Image
-                src="/logo.jpg"
+                src="/images/fast-logo.png"
                 alt="FAST - Foot & Ankle Surgery Teeside Logo"
                 fill
                 priority
-                sizes="140px"
+                sizes="180px"
                 className="object-contain"
               />
             </div>
@@ -90,11 +89,10 @@ export default function SiteHeader() {
                 <Link
                   key={link.label}
                   href={link.href}
-                  className={`py-1 transition-colors relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:bg-[#038BA3] after:transition-all after:duration-300 ${
-                    isActive
-                      ? "text-[#038BA3] font-semibold after:w-full"
-                      : "text-[#0A3562]/80 hover:text-[#038BA3] after:w-0 hover:after:w-full"
-                  }`}
+                  className={`py-1 transition-colors relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:bg-[#038BA3] after:transition-all after:duration-300 ${isActive
+                    ? "text-[#038BA3] font-semibold after:w-full"
+                    : "text-[#0A3562]/80 hover:text-[#038BA3] after:w-0 hover:after:w-full"
+                    }`}
                 >
                   {link.label}
                 </Link>
@@ -142,12 +140,12 @@ export default function SiteHeader() {
           >
             <div className="space-y-6">
               <div className="border-b border-[#0A3562]/10 pb-4">
-                <div className="relative h-12 w-auto aspect-[2.2/1]">
+                <div className="relative h-11 sm:h-12 w-auto aspect-[2.28/1]">
                   <Image
-                    src="/logo.jpg"
+                    src="/images/fast-logo.png"
                     alt="FAST Logo"
                     fill
-                    sizes="140px"
+                    sizes="180px"
                     className="object-contain"
                   />
                 </div>
