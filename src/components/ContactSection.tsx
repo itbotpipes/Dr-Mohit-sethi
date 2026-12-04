@@ -44,14 +44,22 @@ export default function ContactSection() {
           <MotionFade className="lg:col-span-7 flex flex-col justify-center" delay={0.1}>
             {/* Main Headline */}
             <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-white tracking-tight leading-[1.12] mb-4 text-balance">
-              Ready to discuss
-              <br />
-              your care?
+              Ready to book your consultation?
             </h2>
 
             {/* Subtitle Paragraph */}
-            <p className="text-sm sm:text-base text-white/85 leading-relaxed font-normal mb-7 max-w-md">
-              Arrange an appointment to discuss your condition, explore advanced treatment options, and establish a clear clinical pathway.
+            <p className="text-sm sm:text-base text-white/85 leading-relaxed font-normal mb-5 max-w-md">
+              Share a few details about the problem and the team will get back to you to arrange an appointment.
+            </p>
+
+            <p className="text-xs sm:text-sm text-white/75 mb-7">
+              Email:{" "}
+              <a
+                href="mailto:contact@fast-ortho.co.uk"
+                className="font-semibold text-white underline underline-offset-4 decoration-[#038BA3] hover:text-[#038BA3] transition-colors"
+              >
+                contact@fast-ortho.co.uk
+              </a>
             </p>
 
             {/* Email Secretary Button */}
@@ -72,14 +80,14 @@ export default function ContactSection() {
               {!submitted ? (
                 <>
                   <h3 className="text-xs font-bold uppercase tracking-[0.15em] text-[#0A3562] mb-4">
-                    Request Appointment
+                    Request appointment
                   </h3>
 
                   <form onSubmit={handleSubmit} className="space-y-3.5">
                     {/* Full Name */}
                     <div>
                       <label className="block text-[10px] font-bold uppercase tracking-wider text-[#0A3562]/70 mb-1">
-                        Full Name
+                        Full name
                       </label>
                       <input
                         type="text"
@@ -96,7 +104,7 @@ export default function ContactSection() {
                     {/* Phone Number */}
                     <div>
                       <label className="block text-[10px] font-bold uppercase tracking-wider text-[#0A3562]/70 mb-1">
-                        Phone Number
+                        Phone number
                       </label>
                       <input
                         type="tel"
@@ -113,7 +121,7 @@ export default function ContactSection() {
                     {/* Message / Concern */}
                     <div>
                       <label className="block text-[10px] font-bold uppercase tracking-wider text-[#0A3562]/70 mb-1">
-                        Message / Briefly Describe Concern
+                        Briefly describe your concern
                       </label>
                       <textarea
                         rows={3}
@@ -132,10 +140,14 @@ export default function ContactSection() {
                         type="submit"
                         className="w-full py-3 px-5 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#038BA3] text-white hover:bg-[#0A3562] active:scale-[0.99] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-xs"
                       >
-                        <span>Book Appointment</span>
+                        <span>Request appointment</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </button>
                     </div>
+
+                    <p className="text-[11px] text-[#0A3562]/65 leading-relaxed pt-1">
+                      Please do not use this form for emergencies. If you need urgent medical help, call 111 or 999.
+                    </p>
                   </form>
                 </>
               ) : (

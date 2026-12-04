@@ -22,72 +22,72 @@ export const metadata: Metadata = {
 export default function AchievementsPage() {
   const credibilityStats = [
     {
-      metric: "15+",
-      label: "Years in Orthopaedics",
-      detail: "UK & international consultant practice",
-    },
-    {
-      metric: "Gold Medal",
-      label: "Postgraduate Distinction",
-      detail: "Conferred for surgical residency excellence",
-    },
-    {
-      metric: "MCh Orth",
-      label: "Master of Surgery",
-      detail: "Edge Hill University, United Kingdom",
+      metric: "15+ years",
+      label: "Orthopaedic Experience",
+      detail: "in orthopaedics, in the UK and internationally",
     },
     {
       metric: "FRCS",
-      label: "Specialist Register",
-      detail: "GMC Trauma & Orthopaedic Surgery",
+      label: "Royal College Fellow",
+      detail: "Fellow of the Royal College of Surgeons",
+    },
+    {
+      metric: "GMC Specialist",
+      label: "GMC Specialist Register",
+      detail: "listed since 2024",
+    },
+    {
+      metric: "Trainer",
+      label: "Accredited trainer",
+      detail: "teaches and supervises junior doctors",
     },
   ];
 
   const milestones = [
     {
       year: "2024",
-      title: "GMC Specialist Registration (FRCS Tr & Orth)",
+      title: "GMC Specialist Register",
       institution: "General Medical Council & Royal Colleges",
       badge: "Consultant Standing",
       isPrimary: true,
       description:
-        "Formal entry onto the UK GMC Specialist Register in Trauma & Orthopaedic Surgery following FRCS qualification, confirming full independent consultant practice in the UK.",
+        "Listed on the GMC Specialist Register as a Consultant Orthopaedic Surgeon following FRCS qualification.",
     },
     {
       year: "2022",
-      title: "Advanced Foot & Ankle Fellowship",
-      institution: "UK Subspecialist Surgical Center",
+      title: "Advanced Foot & Ankle Fellowship, UK",
+      institution: "UK Subspecialist Surgical Centre",
       badge: "Subspecialist Mastery",
       isPrimary: false,
       description:
-        "Completed intensive subspecialist fellowship training in complex adult foot and ankle reconstructive surgery, joint-sparing osteotomies, and keyhole arthroscopy.",
+        "Completed advanced fellowship training in foot and ankle surgery, UK, covering adult reconstructive surgery, osteotomies, and keyhole arthroscopy.",
     },
     {
       year: "2019",
-      title: "Master of Surgery (MCh Orthopaedics)",
-      institution: "Edge Hill University, United Kingdom",
+      title: "Master of Surgery in Orthopaedics (MCh Ortho)",
+      institution: "Edge Hill University, UK",
       badge: "Postgraduate Master's",
       isPrimary: false,
       description:
-        "Awarded MCh in Orthopaedics from Edge Hill University, UK, focusing on modern evidence-based operative protocols and biomechanical joint preservation.",
+        "Master of Surgery in Orthopaedics (MCh Ortho), Edge Hill University, UK, focusing on evidence-based operative protocols and joint preservation.",
     },
     {
       year: "2011",
-      title: "Orthopaedic Residency & Gold Medal",
+      title: "Orthopaedic Training & Gold Medal",
       institution: "Postgraduate Surgical Residency",
       badge: "Academic Distinction",
       isPrimary: false,
       description:
-        "Completed dedicated postgraduate orthopaedic residency with highest honours; conferred the Gold Medal for exceptional academic, clinical, and operative distinction.",
+        "Completed orthopaedic training and received a gold medal for exceptional performance.",
     },
     {
       year: "2006",
       title: "Medical School Graduation (MBBS)",
-      institution: "Foundational Medical Sciences",
-      badge: "Primary Medical Degrees",
+      institution: "Medical School, India",
+      badge: "Primary Medical Degree",
       isPrimary: false,
       description:
-        "Graduated with comprehensive undergraduate medical and surgical degrees, establishing rigorous foundational anatomy, physiology, and surgical discipline.",
+        "Graduated from medical school in India (MBBS), establishing foundational clinical and surgical discipline.",
     },
   ];
 
@@ -143,7 +143,7 @@ export default function AchievementsPage() {
     },
     {
       role: "Specialist Member",
-      name: "British Foot & Ankle Society",
+      name: "British Foot and Ankle Society",
       detail: "National subspecialist society (BOFAS)",
     },
     {
@@ -369,7 +369,7 @@ export default function AchievementsPage() {
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#0A3562]/10">
                 <div>
                   <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#0A3562] tracking-tight">
-                    Professional memberships.
+                    Recognised by leading professional bodies
                   </h3>
                 </div>
                 <p className="text-xs sm:text-sm text-[#0A3562]/70 max-w-md">
@@ -429,10 +429,10 @@ export default function AchievementsPage() {
                       <GraduationCap className="w-5 h-5" strokeWidth={1.75} />
                     </div>
                     <h4 className="text-base font-bold text-[#0A3562] leading-snug">
-                      Clinical Education
+                      Accredited trainer
                     </h4>
                     <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
-                      Accredited trainer involved in teaching and supervising junior doctors and surgical trainees across the NHS.
+                      Mr Sethi teaches and supervises junior doctors, helping train the next generation of orthopaedic surgeons.
                     </p>
                   </div>
                   <div className="pt-4 mt-6 border-t border-[#0A3562]/8 flex items-center gap-2 text-xs font-semibold text-[#038BA3]">
@@ -447,10 +447,10 @@ export default function AchievementsPage() {
                       <FileText className="w-5 h-5" strokeWidth={1.75} />
                     </div>
                     <h4 className="text-base font-bold text-[#0A3562] leading-snug">
-                      Research &amp; Publications
+                      Research
                     </h4>
                     <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
-                      Active contributor to multiple peer-reviewed orthopaedic research publications and registry audits.
+                      His research publications contribute to better evidence and outcomes in orthopaedic care.
                     </p>
                   </div>
                   <div className="pt-4 mt-6 border-t border-[#0A3562]/8 flex items-center gap-2 text-xs font-semibold text-[#038BA3]">

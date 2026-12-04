@@ -16,14 +16,6 @@ interface ConditionInfo {
 
 const CONDITIONS: ConditionInfo[] = [
   {
-    id: "general",
-    name: "Foot & Ankle Conditions",
-    title: "Foot & Ankle Conditions",
-    image: "/images/anatomy/foot-ankle.jpg",
-    description:
-      "A range of conditions can affect the foot and ankle, causing pain, stiffness and reduced mobility. A thorough clinical assessment ensures accurate diagnosis and targeted treatment.",
-  },
-  {
     id: "bunions",
     name: "Bunions",
     title: "Bunions (Hallux Valgus)",
@@ -33,19 +25,27 @@ const CONDITIONS: ConditionInfo[] = [
   },
   {
     id: "sports",
-    name: "Sports Injuries",
-    title: "Sports Injuries & Ligament Tears",
+    name: "Sports injuries",
+    title: "Sports injuries",
     image: "/images/anatomy/sports-injuries.jpg",
     description:
       "Twists, sprains, and acute tendon injuries from athletic activity. Early assessment enables guided rehabilitation, joint stabilisation, and prompt return to sport.",
   },
   {
     id: "arthritis",
-    name: "Foot & Ankle Arthritis",
-    title: "Foot & Ankle Arthritis",
+    name: "Foot and ankle arthritis",
+    title: "Foot and ankle arthritis",
     image: "/images/anatomy/arthritis.jpg",
     description:
       "Wear and tear of cartilage in the ankle or foot joints leading to chronic pain and stiffness. Management includes joint preservation, targeted injections, and surgical replacement or fusion.",
+  },
+  {
+    id: "general",
+    name: "Other foot and ankle conditions",
+    title: "Other foot and ankle conditions",
+    image: "/images/anatomy/foot-ankle.jpg",
+    description:
+      "A range of conditions can affect the foot and ankle, causing pain, stiffness and reduced mobility. A thorough clinical assessment ensures accurate diagnosis and targeted treatment.",
   },
 ];
 
@@ -136,11 +136,20 @@ export default function PatientResources() {
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-5 text-balance">
                 Understand
                 <br />
-                your condition.
+                your condition
               </h2>
-              <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal">
+              <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal mb-6">
                 Clear, reliable information to help you make informed decisions about your care.
               </p>
+              <div>
+                <Link
+                  href="/blogs"
+                  className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#038BA3] hover:text-[#0A3562] transition-colors"
+                >
+                  <span>Browse all patient information</span>
+                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </Link>
+              </div>
             </MotionFade>
 
             {/* Center Column: Medical Illustration */}

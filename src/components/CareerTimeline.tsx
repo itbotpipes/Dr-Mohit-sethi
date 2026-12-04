@@ -18,45 +18,45 @@ const MILESTONES: Milestone[] = [
   {
     year: "2006",
     badge: "Medical Degree",
-    title: "Undergraduate Medical Training (MBBS)",
+    title: "Medical School Graduation (MBBS)",
     description:
-      "Graduated with comprehensive undergraduate medical and surgical degrees (MBBS), establishing a rigorous foundation in surgical sciences and anatomy.",
+      "Graduated from medical school in India (MBBS), establishing a rigorous foundation in clinical medicine and surgical sciences.",
     image: "/images/journey/edge-hill.jpg",
     imageAlt: "Academic Medical Centre",
   },
   {
     year: "2011",
     badge: "Specialist Training",
-    title: "Orthopaedic Residency & Gold Medal",
+    title: "Orthopaedic Training & Gold Medal",
     description:
-      "Completed dedicated postgraduate orthopaedic surgical residency with highest distinction, awarded the Gold Medal for outstanding academic and clinical achievement.",
+      "Completed orthopaedic training and received a gold medal for exceptional performance.",
     image: "/images/credentials/colonnade.jpg",
     imageAlt: "Collegiate Medical Architecture",
   },
   {
     year: "2019",
     badge: "2019 Milestone",
-    title: "Appointed Consultant Orthopaedic Surgeon",
+    title: "Master of Surgery in Orthopaedics (MCh Ortho)",
     description:
-      "Awarded Master of Surgery (MCh Ortho) and progressed to consultant surgical appointments, focusing on dedicated foot and ankle reconstruction.",
+      "Master of Surgery in Orthopaedics (MCh Ortho), Edge Hill University, UK, strengthening academic rigour and evidence-based surgical practice.",
     image: "/images/journey/uk-fellowship.jpg",
     imageAlt: "Modern British Healthcare Centre",
   },
   {
     year: "2022",
     badge: "Subspecialist Fellowship",
-    title: "Advanced Foot & Ankle Fellowship & Clinical Trainer",
+    title: "Advanced Foot & Ankle Fellowship, UK",
     description:
-      "Completed intensive UK subspecialist fellowship in complex foot and ankle surgery, joint replacement and deformity correction; accredited trainer for surgical trainees.",
+      "Completed advanced fellowship training in foot and ankle surgery, UK, mastering complex reconstructive and joint-preserving techniques.",
     image: "/images/editorial/contact_hospital.jpg",
     imageAlt: "Specialist Surgical Hospital",
   },
   {
     year: "2024",
     badge: "GMC Specialist Recognition",
-    title: "UK Specialist Register & Ongoing Research",
+    title: "GMC Specialist Register",
     description:
-      "Formal entry onto the GMC Specialist Register in Trauma & Orthopaedics following FRCS qualification; contributing to ongoing clinical research and patient outcomes.",
+      "Listed on the GMC Specialist Register as a Consultant Orthopaedic Surgeon following FRCS qualification.",
     image: "/images/journey/uk-fellowship.jpg",
     imageAlt: "Consultant Orthopaedic Surgical Facility",
   },
@@ -147,10 +147,10 @@ export default function CareerTimeline() {
             {/* Left Column: Heading & Subtitle */}
             <MotionFade className="lg:col-span-4 flex flex-col justify-start" delay={0.1}>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-5 text-balance">
-                A commitment to excellence.
+                Training you can trust
               </h2>
               <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal">
-                My journey has been shaped by world-class training, leading institutions and a continual focus on advancing patient care.
+                Mr Sethi&apos;s journey has been shaped by world-class training, leading institutions and a continual focus on advancing patient care.
               </p>
             </MotionFade>
 

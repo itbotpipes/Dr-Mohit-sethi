@@ -2,6 +2,8 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { MotionFade } from "@/components/MotionWrappers";
 
 export default function DoctorIntroduction() {
@@ -17,16 +19,26 @@ export default function DoctorIntroduction() {
           {/* Left Column: Heading & 2 Short Paragraphs */}
           <MotionFade className="lg:col-span-5 flex flex-col justify-center" delay={0.1}>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-6 text-balance">
-              Care built around the individual.
+              Meet Mr Mohit Sethi
             </h2>
 
             <div className="space-y-4 text-base text-[#0A3562]/80 leading-relaxed font-normal">
               <p>
-                I am a consultant orthopaedic surgeon with a specialist interest in foot and ankle surgery, helping people overcome pain and get back to the activities that matter most.
+                Mr Sethi is a Consultant Orthopaedic Surgeon with a specialist interest in foot and ankle surgery. He sees patients at Woodlands Hospital in Darlington and works as an NHS consultant at the University Hospital of North Tees and Hartlepool.
               </p>
               <p>
-                My approach is centred on personalised care, combining evidence-based treatment with a genuine focus on each individual&apos;s goals and lifestyle.
+                He treats conditions such as bunions, sports injuries, big toe arthritis and other foot and ankle problems. Whatever the condition, his approach is the same: listen first, explain clearly, and recommend the treatment that fits each patient&apos;s goals and lifestyle.
               </p>
+            </div>
+
+            <div className="mt-7">
+              <Link
+                href="/about"
+                className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#038BA3] hover:text-[#0A3562] transition-colors"
+              >
+                <span>Read full profile</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </Link>
             </div>
           </MotionFade>
 
@@ -47,7 +59,7 @@ export default function DoctorIntroduction() {
           <MotionFade className="lg:col-span-3 flex flex-col justify-center lg:pl-4" delay={0.3}>
             <div className="relative">
               <blockquote className="font-serif italic text-xl sm:text-2xl text-[#0A3562] leading-snug mb-4">
-                &ldquo;My aim is simple &mdash; better movement, better lives.&rdquo;
+                &ldquo;Better movement, better lives.&rdquo;
               </blockquote>
               
               <div className="pt-2">

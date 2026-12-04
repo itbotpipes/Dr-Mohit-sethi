@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, MapPin, Building2, Stethoscope, ShieldCheck, 
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PageHeroBanner from "@/components/PageHeroBanner";
+import ProfessionalAffiliations from "@/components/ProfessionalAffiliations";
 import ContactSection from "@/components/ContactSection";
 import { MotionFade, MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappers";
 
@@ -40,27 +41,43 @@ export default function AboutPage() {
   const consultationStages = [
     {
       step: "01",
-      title: "Attentive Clinical Consultation",
-      duration: "30-45 Mins",
+      title: "Get in touch.",
+      duration: "Step 01",
       description:
-        "An unhurried outpatient appointment examining your symptom timeline, functional restrictions, and personal physical goals.",
-      keyPoint: "Biomechanical & gait evaluation",
+        "Book online, call, or send an enquiry. The secretary will help choose an appointment date.",
+      keyPoint: "Fast secretarial scheduling",
     },
     {
       step: "02",
-      title: "High-Resolution Diagnostic Review",
-      duration: "Same-Day / Dedicated",
+      title: "Consultation and assessment.",
+      duration: "Step 02",
       description:
-        "Direct review of weight-bearing radiographs, MRI scans, or ultrasound studies, explained thoroughly in clear, jargon-free language.",
-      keyPoint: "Plain English diagnostic review",
+        "Mr Sethi examines the foot or ankle, reviews any scans or X-rays, and explains what is causing the problem.",
+      keyPoint: "Thorough diagnostic review",
     },
     {
       step: "03",
-      title: "Collaborative Treatment Blueprint",
-      duration: "Clear Action Plan",
+      title: "Your plan.",
+      duration: "Step 03",
       description:
-        "Agreement on a clear management pathway—prioritising conservative treatment first, with surgical options planned when appropriate.",
-      keyPoint: "Transparent rehabilitation pathway",
+        "All options are discussed, including non-surgical ones, along with the benefits and risks of each. The decision always rests with the patient.",
+      keyPoint: "Shared decision-making",
+    },
+    {
+      step: "04",
+      title: "Treatment.",
+      duration: "Step 04",
+      description:
+        "If surgery is the right choice, patients know what to expect before, during and after the operation.",
+      keyPoint: "Clear procedural guidance",
+    },
+    {
+      step: "05",
+      title: "Recovery and follow-up.",
+      duration: "Step 05",
+      description:
+        "Patients receive clear guidance and follow-up so they can return to normal activities safely.",
+      keyPoint: "Safe return to activity",
     },
   ];
 
@@ -98,7 +115,7 @@ export default function AboutPage() {
                     Mr Mohit Sethi is a Consultant Orthopaedic Surgeon specialising exclusively in adult foot and ankle surgery, bringing over 15 years of dedicated surgical training and consultant practice across the UK and internationally.
                   </p>
                   <p className="text-sm sm:text-base text-[#0A3562]/75">
-                    Based across Woodlands Hospital in Darlington and the University Hospital of North Tees, his practice blends cutting-edge reconstructive techniques with an unhurried, patient-centred approach.
+                    Based across Woodlands Hospital in Darlington and the University Hospital of North Tees and Hartlepool, his practice blends modern reconstructive techniques with an unhurried, patient-centred approach.
                   </p>
                 </div>
 
@@ -358,84 +375,104 @@ export default function AboutPage() {
         <section className="py-16 sm:py-20 lg:py-24 bg-white border-t border-[#0A3562]/10">
           <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
             
-            <MotionFade className="max-w-2xl mb-12" delay={0.1}>
-              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
-                Where Mr Mohit Sethi practises.
-              </h2>
-              <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal mt-2">
-                Providing consultant orthopaedic care across dedicated private hospital suites and academic NHS foundation trusts.
-              </p>
+            <MotionFade className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12" delay={0.1}>
+              <div className="max-w-2xl">
+                <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
+                  Flexible ways to see Mr Sethi
+                </h2>
+                <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal mt-2">
+                  Consultant foot and ankle care tailored for NHS, private self-pay, and medically insured patients across Darlington and Teesside.
+                </p>
+              </div>
+              <Link
+                href="/book-appointment"
+                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] transition-all shadow-xs self-start md:self-end shrink-0"
+              >
+                <span>Request an appointment</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
             </MotionFade>
 
-            <MotionStaggerGroup className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
               
-              {/* Location 1: Woodlands Hospital */}
-              <MotionStaggerItem className="p-8 sm:p-10 rounded-2xl bg-white border border-[#0A3562]/12 shadow-sm hover:border-[#038BA3]/40 transition-all flex flex-col justify-between">
-                <div className="space-y-4">
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="w-11 h-11 rounded-xl bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center shrink-0">
-                      <MapPin className="w-5 h-5" />
-                    </div>
-                    <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3]">
-                      Private &amp; Medical Insured
-                    </span>
-                  </div>
-
-                  <h3 className="text-2xl font-bold text-[#0A3562]">
-                    Woodlands Hospital
-                  </h3>
-                  <p className="text-xs text-[#038BA3] font-semibold uppercase tracking-wider">
-                    Darlington · Circle Health Group
-                  </p>
-                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal pt-2">
-                    Consultant practice providing private and medical-insured outpatient consultations, dedicated foot and ankle elective surgery, rapid on-site MRI and CT imaging, and tailored physiotherapy rehabilitation.
-                  </p>
-                  <div className="pt-2 text-xs text-[#0A3562]/70 space-y-1">
-                    <p>• Dedicated ultra-clean laminar airflow theatres</p>
-                    <p>• Direct self-pay consultations (no GP referral strictly required)</p>
-                    <p>• Recognized by all major UK private insurers (Bupa, AXA, Aviva, WPA)</p>
-                  </div>
-                </div>
-
-                <div className="pt-6 mt-6 border-t border-[#0A3562]/10 flex items-center justify-between text-xs text-[#0A3562]/70">
-                  <span className="font-medium text-[#0A3562]/60">Morton Park Way, Darlington, DL1 4PL</span>
-                  <Link href="/contact" className="font-bold text-[#038BA3] hover:text-[#0A3562] transition-colors">
-                    Book clinic →
-                  </Link>
-                </div>
-              </MotionStaggerItem>
-
-              {/* Location 2: NHS Trust */}
-              <MotionStaggerItem className="p-8 sm:p-10 rounded-2xl bg-white border border-[#0A3562]/12 shadow-sm hover:border-[#0A3562]/30 transition-all flex flex-col justify-between">
+              {/* Pathway 1: NHS Patients */}
+              <MotionStaggerItem className="p-7 sm:p-8 rounded-2xl bg-white border border-[#0A3562]/12 shadow-sm hover:border-[#0A3562]/30 transition-all flex flex-col justify-between">
                 <div className="space-y-4">
                   <div className="flex items-start justify-between gap-4">
                     <div className="w-11 h-11 rounded-xl bg-[#0A3562]/10 text-[#0A3562] flex items-center justify-center shrink-0">
                       <Building2 className="w-5 h-5" />
                     </div>
                     <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#0A3562]/10 text-[#0A3562]">
-                      NHS Foundation Trust
+                      NHS
                     </span>
                   </div>
 
-                  <h3 className="text-2xl font-bold text-[#0A3562]">
-                    University Hospital of North Tees
+                  <h3 className="text-xl font-bold text-[#0A3562]">
+                    NHS patients
                   </h3>
-                  <p className="text-xs text-[#0A3562]/70 font-semibold uppercase tracking-wider">
-                    Stockton-on-Tees &amp; Hartlepool
+                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal">
+                    Seen through the University Hospital of North Tees and Hartlepool.
                   </p>
-                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal pt-2">
-                    Subspecialist consultant practice managing elective adult foot and ankle reconstruction, complex trauma services, active clinical audit, and training the next generation of UK orthopaedic surgeons.
-                  </p>
-                  <div className="pt-2 text-xs text-[#0A3562]/70 space-y-1">
-                    <p>• Complex foot and ankle reconstruction tertiary referrals</p>
-                    <p>• Orthopaedic trauma &amp; specialist post-injury management</p>
-                    <p>• NHS surgical registrar &amp; medical student training unit</p>
-                  </div>
                 </div>
 
-                <div className="pt-6 mt-6 border-t border-[#0A3562]/10 flex items-center justify-between text-xs text-[#0A3562]/70">
-                  <span className="font-medium text-[#0A3562]/60">Referrals via NHS e-RS / GP Referral</span>
-                  <span className="font-bold text-[#0A3562]">NHS Referral</span>
+                <div className="pt-5 mt-6 border-t border-[#0A3562]/10 text-xs font-medium text-[#0A3562]/60">
+                  Referrals via GP / NHS e-RS
+                </div>
+              </MotionStaggerItem>
+
+              {/* Pathway 2: Private (Self-Pay) Patients */}
+              <MotionStaggerItem className="p-7 sm:p-8 rounded-2xl bg-white border border-[#0A3562]/12 shadow-sm hover:border-[#038BA3]/40 transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="w-11 h-11 rounded-xl bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center shrink-0">
+                      <MapPin className="w-5 h-5" />
+                    </div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3]">
+                      Self-Pay
+                    </span>
+                  </div>
+
+                  <h3 className="text-xl font-bold text-[#0A3562]">
+                    Private (self-pay) patients
+                  </h3>
+                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal">
+                    Seen at Woodlands Hospital, Darlington.
+                  </p>
+                </div>
+
+                <div className="pt-5 mt-6 border-t border-[#0A3562]/10 flex items-center justify-between text-xs">
+                  <span className="font-medium text-[#0A3562]/60">Direct booking available</span>
+                  <Link href="/book-appointment" className="font-bold text-[#038BA3] hover:text-[#0A3562] transition-colors">
+                    Book →
+                  </Link>
+                </div>
+              </MotionStaggerItem>
+
+              {/* Pathway 3: Insured Patients */}
+              <MotionStaggerItem className="p-7 sm:p-8 rounded-2xl bg-white border border-[#0A3562]/12 shadow-sm hover:border-[#038BA3]/40 transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="w-11 h-11 rounded-xl bg-[#038BA3]/10 text-[#038BA3] flex items-center justify-center shrink-0">
+                      <ShieldCheck className="w-5 h-5" />
+                    </div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#038BA3]/10 text-[#038BA3]">
+                      Medical Insurance
+                    </span>
+                  </div>
+
+                  <h3 className="text-xl font-bold text-[#0A3562]">
+                    Insured patients
+                  </h3>
+                  <p className="text-sm text-[#0A3562]/80 leading-relaxed font-normal">
+                    Seen at Woodlands Hospital, Darlington. Patients should check with their insurer before booking.
+                  </p>
+                </div>
+
+                <div className="pt-5 mt-6 border-t border-[#0A3562]/10 flex items-center justify-between text-xs">
+                  <span className="font-medium text-[#0A3562]/60">Pre-authorisation advised</span>
+                  <Link href="/book-appointment" className="font-bold text-[#038BA3] hover:text-[#0A3562] transition-colors">
+                    Book →
+                  </Link>
                 </div>
               </MotionStaggerItem>
 
@@ -450,14 +487,14 @@ export default function AboutPage() {
             
             <MotionFade className="max-w-2xl mb-12" delay={0.1}>
               <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
-                What to expect during your consultation.
+                Your care, step by step
               </h2>
               <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal mt-2">
-                A structured, unhurried pathway designed to give you clarity and confidence from day one.
+                What to expect at each stage of your consultation, treatment planning, and recovery.
               </p>
             </MotionFade>
 
-            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {consultationStages.map((stage) => (
                 <MotionStaggerItem
                   key={stage.step}
@@ -600,7 +637,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* SECTION 07 — Final Consultation CTA (Same as Home Page) */}
+        {/* SECTION 07 — Memberships and Professional Roles */}
+        <ProfessionalAffiliations />
+
+        {/* SECTION 08 — Final Consultation CTA (Same as Home Page) */}
         <ContactSection />
 
       </main>

@@ -18,18 +18,16 @@ export default function HeroSection() {
           {/* Left Column: Calm Typography & Actions */}
           <MotionFade className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center pt-4 sm:pt-6 lg:pt-10" delay={0.05} yOffset={20}>
             {/* Serif Main Headline */}
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.25rem] font-normal tracking-tight text-[#0A3562] leading-[1.1] mb-4">
-              Movement
-              <br />
-              matters.
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-normal tracking-tight text-[#0A3562] leading-[1.12] mb-4 text-balance">
+              Specialist foot and ankle surgery in Darlington and Teesside
             </h1>
 
             {/* Teal accent line from logo */}
             <div className="w-10 h-[2px] bg-[#038BA3] mb-4" aria-hidden="true" />
 
             {/* Short Supporting Description */}
-            <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed max-w-md mb-6 font-normal">
-              Expert orthopaedic care for a more active, healthier tomorrow.
+            <p className="text-sm sm:text-base text-[#0A3562]/80 leading-relaxed max-w-lg mb-6 font-normal">
+              Mr Mohit Sethi is a Consultant Orthopaedic Surgeon who helps people overcome foot and ankle pain and get back to the activities they enjoy.
             </p>
 
             {/* CTA Group */}
@@ -38,15 +36,15 @@ export default function HeroSection() {
                 href="#contact"
                 className="inline-flex items-center gap-2 px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-[#038BA3] text-white hover:bg-[#0A3562] active:scale-[0.99] transition-all shadow-xs"
               >
-                <span>Request an Appointment</span>
+                <span>Request an appointment</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
 
               <Link
-                href="#about"
+                href="#expertise"
                 className="text-xs sm:text-sm font-medium text-[#0A3562] hover:text-[#038BA3] underline underline-offset-4 decoration-[#038BA3]/50 hover:decoration-[#038BA3] transition-colors"
               >
-                Learn about my approach
+                See what he treats
               </Link>
             </div>
 
@@ -71,7 +69,7 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-[#0A3562] leading-snug">
-                    Restoring mobility
+                    Over 15 years&apos; experience in orthopaedics
                   </p>
                 </div>
               </MotionStaggerItem>
@@ -95,7 +93,7 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-[#0A3562] leading-snug">
-                    Getting you back to what you love
+                    NHS, self-pay and insured patients welcome
                   </p>
                 </div>
               </MotionStaggerItem>
@@ -118,7 +116,7 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-[#0A3562] leading-snug">
-                    Personalised, evidence-based care
+                    Consultant at Woodlands Hospital, Darlington, and University Hospital of North Tees and Hartlepool
                   </p>
                 </div>
               </MotionStaggerItem>

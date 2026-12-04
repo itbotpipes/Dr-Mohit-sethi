@@ -188,10 +188,10 @@ export const TREATMENTS: Treatment[] = [
 export const CAREER_MILESTONES: TimelineMilestone[] = [
   {
     year: "2006",
-    title: "Medical Graduation",
+    title: "Medical Graduation (MBBS)",
     institution: "Medical School, India",
     description:
-      "Graduated from medical school in India, building foundational clinical acumen and surgical disciplines.",
+      "Graduated from medical school in India (MBBS).",
   },
   {
     year: "2011",
@@ -199,30 +199,30 @@ export const CAREER_MILESTONES: TimelineMilestone[] = [
     institution: "Orthopaedic Residency",
     badge: "Gold Medallist",
     description:
-      "Completed rigorous orthopaedic specialty training, earning a Gold Medal for exceptional academic and clinical performance.",
+      "Completed orthopaedic training and received a gold medal for exceptional performance.",
   },
   {
     year: "2019",
-    title: "Master of Surgery (MCh Orth)",
-    institution: "Edge Hill University, United Kingdom",
+    title: "Master of Surgery in Orthopaedics (MCh Ortho)",
+    institution: "Edge Hill University, UK",
     description:
-      "Awarded Master of Surgery (MCh) in Orthopaedics in the United Kingdom, strengthening academic rigour and evidence-based surgical methodologies.",
+      "Master of Surgery in Orthopaedics (MCh Ortho), Edge Hill University, UK.",
   },
   {
     year: "2022",
-    title: "Advanced Specialist Fellowship",
-    institution: "NHS Specialist Centres, United Kingdom",
+    title: "Advanced Foot & Ankle Fellowship",
+    institution: "United Kingdom",
     badge: "Foot & Ankle Fellowship",
     description:
-      "Completed advanced subspecialist fellowship training in complex Foot & Ankle Surgery in the UK, mastering intricate reconstructive procedures.",
+      "Completed advanced fellowship training in foot and ankle surgery, UK.",
   },
   {
     year: "2024",
-    title: "UK Specialist Register Recognition",
+    title: "GMC Specialist Register",
     institution: "General Medical Council / Royal Colleges",
     badge: "GMC Specialist Register",
     description:
-      "Formally admitted to the General Medical Council (GMC) Specialist Register in Trauma & Orthopaedic Surgery following attainment of FRCS.",
+      "Listed on the GMC Specialist Register as a Consultant Orthopaedic Surgeon.",
   },
 ];
 
@@ -255,16 +255,16 @@ export const MEMBERSHIPS: Membership[] = [
 
 export const PROFESSIONAL_ACTIVITIES = [
   {
-    title: "Medical Education & Training",
+    title: "Accredited trainer",
     role: "Accredited Clinical Trainer",
     description:
-      "Actively involved in teaching, examining, and supervising junior orthopaedic doctors and specialty registrars, maintaining the highest clinical standards across UK training programmes.",
+      "Mr Sethi teaches and supervises junior doctors, helping train the next generation of orthopaedic surgeons.",
   },
   {
-    title: "Research & Academic Contributions",
+    title: "Research",
     role: "Orthopaedic Research Contributor",
     description:
-      "Committed to advancing surgical knowledge through multiple peer-reviewed publications and clinical contributions within trauma and orthopaedic surgery.",
+      "His research publications contribute to better evidence and outcomes in orthopaedic care.",
   },
 ];
 

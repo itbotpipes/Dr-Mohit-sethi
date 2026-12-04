@@ -1,6 +1,7 @@
 import React from "react";
 import SiteHeader from "@/components/SiteHeader";
 import HeroSection from "@/components/HeroSection";
+import KeyFactsStrip from "@/components/KeyFactsStrip";
 import DoctorIntroduction from "@/components/DoctorIntroduction";
 import ExpertiseSection from "@/components/ExpertiseSection";
 import CareerTimeline from "@/components/CareerTimeline";
@@ -20,6 +21,9 @@ export default function Home() {
       <main id="main-content" className="flex-1 w-full bg-white">
         {/* 2. Hero Section */}
         <HeroSection />
+
+        {/* 2b. Key Facts Strip */}
+        <KeyFactsStrip />
 
         {/* 3. About Section */}
         <DoctorIntroduction />

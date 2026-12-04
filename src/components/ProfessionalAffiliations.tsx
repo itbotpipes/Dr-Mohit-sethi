@@ -14,7 +14,7 @@ export default function ProfessionalAffiliations() {
         {/* Section Heading */}
         <MotionFade delay={0.1}>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] mb-14 text-balance">
-            Recognised. Respected. Committed.
+            Recognised by leading professional bodies
           </h2>
         </MotionFade>
 
@@ -79,7 +79,7 @@ export default function ProfessionalAffiliations() {
             </div>
             <div>
               <p className="text-xs sm:text-[13px] font-bold text-[#0A3562] leading-snug">
-                British Foot &amp;
+                British Foot and
               </p>
               <p className="text-xs sm:text-[13px] font-bold text-[#0A3562] leading-snug">
                 Ankle Society
@@ -122,10 +122,10 @@ export default function ProfessionalAffiliations() {
             </div>
             <div>
               <h3 className="text-sm sm:text-base font-bold text-[#0A3562] mb-1">
-                Accredited Clinical Trainer
+                Accredited trainer
               </h3>
               <p className="text-xs sm:text-[13px] text-[#0A3562]/75 leading-relaxed">
-                Training the next generation of orthopaedic surgeons through clinical mentorship and surgical fellowships.
+                Mr Sethi teaches and supervises junior doctors, helping train the next generation of orthopaedic surgeons.
               </p>
             </div>
           </MotionStaggerItem>
@@ -137,10 +137,10 @@ export default function ProfessionalAffiliations() {
             </div>
             <div>
               <h3 className="text-sm sm:text-base font-bold text-[#0A3562] mb-1">
-                Research Contributions
+                Research
               </h3>
               <p className="text-xs sm:text-[13px] text-[#0A3562]/75 leading-relaxed">
-                Contributing to advancing clinical knowledge, surgical outcomes, and evidence-based foot and ankle care.
+                His research publications contribute to better evidence and outcomes in orthopaedic care.
               </p>
             </div>
           </MotionStaggerItem>

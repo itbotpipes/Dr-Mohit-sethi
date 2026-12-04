@@ -26,9 +26,25 @@ export default function PatientJourney() {
             </h2>
 
             {/* Paragraph */}
-            <p className="text-base sm:text-lg text-white/85 leading-relaxed font-light max-w-md">
-              I believe in working closely with every patient, combining expertise with understanding, to achieve the best possible outcomes together.
+            <p className="text-base sm:text-lg text-white/85 leading-relaxed font-light max-w-md mb-7">
+              Mr Sethi believes the best outcomes come from working closely with every patient. He combines surgical expertise with a real understanding of each person&apos;s pain, goals and daily life, so every decision about care is made together.
             </p>
+
+            {/* Three short points */}
+            <ul className="space-y-3 border-t border-white/15 pt-6 max-w-md text-xs sm:text-sm text-white/80 leading-relaxed">
+              <li className="flex items-start gap-2.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] mt-2 shrink-0" />
+                <span><strong className="text-white font-semibold">Listens first.</strong> Time is taken to understand the problem and what matters most to the patient.</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] mt-2 shrink-0" />
+                <span><strong className="text-white font-semibold">Explains clearly.</strong> Diagnosis and treatment options are explained in plain language, with no jargon.</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] mt-2 shrink-0" />
+                <span><strong className="text-white font-semibold">Decides together.</strong> Every option is discussed openly, including non-surgical ones, and the final choice is the patient&apos;s.</span>
+              </li>
+            </ul>
           </MotionFade>
 
           {/* Right Column: Arched Scenic Visual (Hiker Looking over Lake) */}
