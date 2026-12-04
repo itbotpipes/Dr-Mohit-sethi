@@ -10,9 +10,9 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative pt-24 pb-10 sm:pt-28 sm:pb-12 lg:pt-28 lg:pb-14 bg-white overflow-hidden"
+      className="relative pt-28 pb-16 sm:pt-32 sm:pb-20 lg:min-h-screen lg:flex lg:items-center lg:pt-[84px] lg:pb-12 bg-white overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+      <div className="max-w-7xl w-full mx-auto px-6 sm:px-10 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
           {/* Left Column: Calm Typography & Actions */}

@@ -2,10 +2,11 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Metadata } from "next";
-import { ArrowRight, CheckCircle2, MapPin, Building2, Stethoscope, ShieldCheck, Activity, Sparkles, Clock, Compass } from "lucide-react";
+import { ArrowRight, CheckCircle2, MapPin, Building2, Stethoscope, ShieldCheck, Activity, Sparkles, Compass } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import PageHeroBanner from "@/components/PageHeroBanner";
+import AboutCareSteps from "@/components/AboutCareSteps";
 import ProfessionalAffiliations from "@/components/ProfessionalAffiliations";
 import ContactSection from "@/components/ContactSection";
 import { MotionFade, MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappers";
@@ -38,54 +39,11 @@ export default function AboutPage() {
     },
   ];
 
-  const consultationStages = [
-    {
-      step: "01",
-      title: "Get in touch.",
-      duration: "Step 01",
-      description:
-        "Book online, call, or send an enquiry. The secretary will help choose an appointment date.",
-      keyPoint: "Fast secretarial scheduling",
-    },
-    {
-      step: "02",
-      title: "Consultation and assessment.",
-      duration: "Step 02",
-      description:
-        "Mr Sethi examines the foot or ankle, reviews any scans or X-rays, and explains what is causing the problem.",
-      keyPoint: "Thorough diagnostic review",
-    },
-    {
-      step: "03",
-      title: "Your plan.",
-      duration: "Step 03",
-      description:
-        "All options are discussed, including non-surgical ones, along with the benefits and risks of each. The decision always rests with the patient.",
-      keyPoint: "Shared decision-making",
-    },
-    {
-      step: "04",
-      title: "Treatment.",
-      duration: "Step 04",
-      description:
-        "If surgery is the right choice, patients know what to expect before, during and after the operation.",
-      keyPoint: "Clear procedural guidance",
-    },
-    {
-      step: "05",
-      title: "Recovery and follow-up.",
-      duration: "Step 05",
-      description:
-        "Patients receive clear guidance and follow-up so they can return to normal activities safely.",
-      keyPoint: "Safe return to activity",
-    },
-  ];
-
   return (
     <>
       <SiteHeader />
 
-      <main className="flex-1 w-full bg-white overflow-hidden">
+      <main className="flex-1 w-full bg-white overflow-x-clip">
         
         {/* Top Cinematic Hero Banner (Protected) */}
         <PageHeroBanner
@@ -481,54 +439,8 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* SECTION 05 — The Patient Consultation Journey (Major Step Process) */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-white border-t border-[#0A3562]/10">
-          <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
-            
-            <MotionFade className="max-w-2xl mb-12" delay={0.1}>
-              <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#0A3562] tracking-tight leading-[1.18]">
-                Your care, step by step
-              </h2>
-              <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal mt-2">
-                What to expect at each stage of your consultation, treatment planning, and recovery.
-              </p>
-            </MotionFade>
-
-            <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {consultationStages.map((stage) => (
-                <MotionStaggerItem
-                  key={stage.step}
-                  className="p-8 rounded-2xl bg-white border border-[#0A3562]/10 shadow-2xs hover:border-[#038BA3]/30 transition-all flex flex-col justify-between"
-                >
-                  <div className="space-y-4">
-                    <div className="flex items-center justify-between">
-                      <span className="font-sans text-3xl font-bold text-[#038BA3]">
-                        {stage.step}
-                      </span>
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[#0A3562]/65 bg-[#0A3562]/5 px-2.5 py-1 rounded-md">
-                        <Clock className="w-3.5 h-3.5 text-[#038BA3]" />
-                        {stage.duration}
-                      </span>
-                    </div>
-
-                    <h3 className="text-lg font-bold text-[#0A3562] leading-snug">
-                      {stage.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-[#0A3562]/75 leading-relaxed font-normal">
-                      {stage.description}
-                    </p>
-                  </div>
-
-                  <div className="pt-5 mt-6 border-t border-[#0A3562]/10 flex items-center gap-2 text-xs font-semibold text-[#038BA3]">
-                    <CheckCircle2 className="w-4 h-4 shrink-0" />
-                    <span>{stage.keyPoint}</span>
-                  </div>
-                </MotionStaggerItem>
-              ))}
-            </MotionStaggerGroup>
-
-          </div>
-        </section>
+        {/* SECTION 05 — The Patient Consultation Journey (Scroll-Locked Stepper) */}
+        <AboutCareSteps />
 
         {/* SECTION 06 — Selected Qualifications & Accreditations Matrix */}
         <section className="py-16 sm:py-20 lg:py-24 bg-white border-t border-[#0A3562]/10">

@@ -26,7 +26,7 @@ export default function KeyFactsStrip() {
   return (
     <section
       aria-label="Key clinical credentials"
-      className="py-10 sm:py-12 bg-white border-t border-[#0A3562]/10"
+      className="py-14 sm:py-16 lg:py-20 bg-white border-t border-[#0A3562]/10"
     >
       <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
         <MotionStaggerGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0">
