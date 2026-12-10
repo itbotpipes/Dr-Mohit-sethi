@@ -24,10 +24,10 @@ export default function DoctorIntroduction() {
 
             <div className="space-y-4 text-base text-[#0A3562]/80 leading-relaxed font-normal">
               <p>
-                Mr Sethi is a Consultant Orthopaedic Surgeon with a specialist interest in foot and ankle surgery. He sees patients at Woodlands Hospital in Darlington and works as an NHS consultant at the University Hospital of North Tees and Hartlepool.
+                Mr Sethi is a Consultant Orthopaedic Surgeon specialising in foot and ankle surgery. He has worked as a consultant in the UK and internationally, with extensive expertise in complex orthopaedic conditions.
               </p>
               <p>
-                He treats conditions such as bunions, sports injuries, big toe arthritis and other foot and ankle problems. Whatever the condition, his approach is the same: listen first, explain clearly, and recommend the treatment that fits each patient&apos;s goals and lifestyle.
+                His particular focus is sports injuries, bunion correction and big toe joint replacement, supported by advanced fellowship training in foot and ankle surgery.
               </p>
             </div>
 

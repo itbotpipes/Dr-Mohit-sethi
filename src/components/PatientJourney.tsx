@@ -27,22 +27,22 @@ export default function PatientJourney() {
 
             {/* Paragraph */}
             <p className="text-base sm:text-lg text-white/85 leading-relaxed font-light max-w-md mb-7">
-              Mr Sethi believes the best outcomes come from working closely with every patient. He combines surgical expertise with a real understanding of each person&apos;s pain, goals and daily life, so every decision about care is made together.
+              The best outcomes come from working closely with every patient. Mr Sethi combines surgical expertise with a clear understanding of each person&apos;s goals, so every decision about care is made together.
             </p>
 
             {/* Three short points */}
             <ul className="space-y-3 border-t border-white/15 pt-6 max-w-md text-xs sm:text-sm text-white/80 leading-relaxed">
               <li className="flex items-start gap-2.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] mt-2 shrink-0" />
-                <span><strong className="text-white font-semibold">Listens first.</strong> Time is taken to understand the problem and what matters most to the patient.</span>
+                <span><strong className="text-white font-semibold">Listens first.</strong> Time is taken to understand the problem and what matters most.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] mt-2 shrink-0" />
-                <span><strong className="text-white font-semibold">Explains clearly.</strong> Diagnosis and treatment options are explained in plain language, with no jargon.</span>
+                <span><strong className="text-white font-semibold">Explains clearly.</strong> Options are explained in plain language, with no jargon.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#038BA3] mt-2 shrink-0" />
-                <span><strong className="text-white font-semibold">Decides together.</strong> Every option is discussed openly, including non-surgical ones, and the final choice is the patient&apos;s.</span>
+                <span><strong className="text-white font-semibold">Decides together.</strong> Every option, including non-surgical ones, is discussed. The choice is the patient&apos;s.</span>
               </li>
             </ul>
           </MotionFade>
@@ -61,7 +61,7 @@ export default function PatientJourney() {
               <div className="relative aspect-[16/10] w-full rounded-l-[160px] rounded-r-2xl overflow-hidden shadow-2xl bg-[#0A3562]">
                 <Image
                   src="/images/editorial/patient_care_hiker.jpg"
-                  alt="Solitary hiker on mountain summit enjoying restored movement and freedom"
+                  alt="Hiker on a mountain ridge, representing a return to movement after treatment"
                   fill
                   sizes="(max-width: 768px) 100vw, 680px"
                   className="object-cover object-center filter contrast-[1.05]"

@@ -12,16 +12,18 @@ interface ConditionInfo {
   title: string;
   image: string;
   description: string;
+  href: string;
 }
 
 const CONDITIONS: ConditionInfo[] = [
   {
     id: "bunions",
     name: "Bunions",
-    title: "Bunions (Hallux Valgus)",
+    title: "Bunions",
     image: "/images/anatomy/bunions.jpg",
     description:
-      "A structural deformity of the big toe joint that causes swelling, pain and difficulty fitting shoes. Treatments include footwear adjustments, orthotics, and modern corrective surgery.",
+      "A bump at the base of the big toe that causes pain, swelling and difficulty with shoes. Treatment ranges from footwear changes and orthotics to corrective surgery.",
+    href: "/blogs/understanding-bunions-hallux-valgus",
   },
   {
     id: "sports",
@@ -29,7 +31,8 @@ const CONDITIONS: ConditionInfo[] = [
     title: "Sports injuries",
     image: "/images/anatomy/sports-injuries.jpg",
     description:
-      "Twists, sprains, and acute tendon injuries from athletic activity. Early assessment enables guided rehabilitation, joint stabilisation, and prompt return to sport.",
+      "Ankle sprains, tendon injuries and other problems caused by running, football and other activity. Many settle with physiotherapy; some need surgery.",
+    href: "/blogs/recovering-from-ankle-ligament-injuries",
   },
   {
     id: "arthritis",
@@ -37,7 +40,8 @@ const CONDITIONS: ConditionInfo[] = [
     title: "Foot and ankle arthritis",
     image: "/images/anatomy/arthritis.jpg",
     description:
-      "Wear and tear of cartilage in the ankle or foot joints leading to chronic pain and stiffness. Management includes joint preservation, targeted injections, and surgical replacement or fusion.",
+      "Wear and tear in the joints of the foot and ankle, causing pain and stiffness. Options range from supportive footwear and medication to joint replacement or fusion.",
+    href: "/blogs/big-toe-joint-arthritis-cheilectomy-fusion-replacement",
   },
   {
     id: "general",
@@ -45,7 +49,8 @@ const CONDITIONS: ConditionInfo[] = [
     title: "Other foot and ankle conditions",
     image: "/images/anatomy/foot-ankle.jpg",
     description:
-      "A range of conditions can affect the foot and ankle, causing pain, stiffness and reduced mobility. A thorough clinical assessment ensures accurate diagnosis and targeted treatment.",
+      "Persistent pain, swelling or deformity not listed above. A consultation gives a clear diagnosis and a plan.",
+    href: "/blogs",
   },
 ];
 
@@ -139,7 +144,7 @@ export default function PatientResources() {
                 your condition
               </h2>
               <p className="text-base text-[#0A3562]/80 leading-relaxed font-normal mb-6">
-                Clear, reliable information to help you make informed decisions about your care.
+                Short, clear guides to common foot and ankle problems.
               </p>
               <div>
                 <Link
@@ -200,7 +205,7 @@ export default function PatientResources() {
                   {selected.description}
                 </p>
                 <Link
-                  href="#contact"
+                  href={selected.href}
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#038BA3] hover:text-[#0A3562] transition-colors group"
                 >
                   <span>Learn more</span>

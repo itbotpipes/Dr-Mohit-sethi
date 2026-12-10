@@ -49,7 +49,7 @@ export default function ContactSection() {
 
             {/* Subtitle Paragraph */}
             <p className="text-sm sm:text-base text-white/85 leading-relaxed font-normal mb-5 max-w-md">
-              Share a few details about the problem and the team will get back to you to arrange an appointment.
+              Send a few details and the team will reply to arrange your appointment.
             </p>
 
             <p className="text-xs sm:text-sm text-white/75 mb-7">

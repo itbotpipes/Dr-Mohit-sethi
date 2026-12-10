@@ -6,19 +6,19 @@ import { MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappe
 const KEY_FACTS = [
   {
     title: "15+ years",
-    description: "in orthopaedics, in the UK and internationally",
+    description: "Orthopaedic experience, UK and abroad",
   },
   {
     title: "FRCS",
-    description: "Fellow of the Royal College of Surgeons",
+    description: "Fellow, Royal College of Surgeons",
   },
   {
     title: "GMC Specialist Register",
-    description: "listed since 2024",
+    description: "Listed since 2024",
   },
   {
-    title: "Accredited trainer",
-    description: "teaches and supervises junior doctors",
+    title: "Foot and ankle fellowship",
+    description: "Advanced UK training, 2022",
   },
 ];
 

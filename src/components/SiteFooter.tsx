@@ -55,7 +55,7 @@ export default function SiteFooter() {
 
             {/* Right: Copyright & Legal Modals */}
             <div className="flex flex-col items-center md:items-end text-center md:text-right text-xs text-[#0A3562]/70 space-y-1.5">
-              <p>© 2024 Mr Mohit Sethi. All rights reserved.</p>
+              <p>© 2026 Mr Mohit Sethi. All rights reserved.</p>
               <div className="flex items-center gap-4 text-[11px] text-[#0A3562]/60">
                 <button
                   type="button"

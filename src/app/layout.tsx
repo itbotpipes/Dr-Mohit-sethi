@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Mr Mohit Sethi | Consultant Orthopaedic Surgeon | Foot & Ankle Specialist",
   description:
-    "Official practice and consultant portfolio for Mr Mohit Sethi, Consultant Orthopaedic Surgeon specialising in foot and ankle surgery in the United Kingdom.",
+    "Consultant foot and ankle surgeon in Darlington and Teesside. Bunions, sports injuries and big toe arthritis. NHS, self-pay and insured patients.",
   keywords: [
     "Mr Mohit Sethi",
     "Consultant Orthopaedic Surgeon",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mr Mohit Sethi — Consultant Orthopaedic Surgeon",
     description:
-      "Specialist foot and ankle surgical practice in the United Kingdom. Movement matters. So does experience.",
+      "Consultant foot and ankle surgeon in Darlington and Teesside. Bunions, sports injuries and big toe arthritis. NHS, self-pay and insured patients.",
     type: "website",
     locale: "en_GB",
     siteName: "Mr Mohit Sethi Portfolio",

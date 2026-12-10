@@ -125,7 +125,7 @@ export default function ProfessionalAffiliations() {
                 Accredited trainer
               </h3>
               <p className="text-xs sm:text-[13px] text-[#0A3562]/75 leading-relaxed">
-                Mr Sethi teaches and supervises junior doctors, helping train the next generation of orthopaedic surgeons.
+                Teaches and supervises junior doctors.
               </p>
             </div>
           </MotionStaggerItem>
@@ -140,7 +140,7 @@ export default function ProfessionalAffiliations() {
                 Research
               </h3>
               <p className="text-xs sm:text-[13px] text-[#0A3562]/75 leading-relaxed">
-                His research publications contribute to better evidence and outcomes in orthopaedic care.
+                Author of multiple high-quality orthopaedic research publications.
               </p>
             </div>
           </MotionStaggerItem>

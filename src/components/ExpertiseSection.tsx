@@ -7,14 +7,14 @@ import { ArrowRight } from "lucide-react";
 import { MotionFade, MotionStaggerGroup, MotionStaggerItem } from "@/components/MotionWrappers";
 
 export default function ExpertiseSection() {
-  const featuredAreas = [
+  const treatmentAreas = [
     {
       id: "foot-ankle",
       title: "Foot and ankle surgery",
-      subtitle: "Assessment and surgical treatment for painful, stiff or unstable feet and ankles",
+      subtitle: "Surgical care for painful, stiff or unstable feet and ankles",
       image: "/images/editorial/foot_walking.jpg",
       alt: "Feet walking freely along the coastline",
-      href: "#patient-info",
+      href: "/blogs/preparing-for-foot-and-ankle-surgery",
     },
     {
       id: "sports-injuries",
@@ -22,72 +22,78 @@ export default function ExpertiseSection() {
       subtitle: "Treatment to help active people recover and return to sport",
       image: "/images/editorial/runner_trail.jpg",
       alt: "Runner on a scenic alpine trail",
-      href: "#patient-info",
+      href: "/blogs/recovering-from-ankle-ligament-injuries",
     },
     {
       id: "bunion-correction",
       title: "Bunion correction",
-      subtitle: "Surgery to relieve pain and improve how the foot works",
+      subtitle: "Surgery to relieve pain and restore comfortable walking",
       image: "/images/editorial/bunion_feet.jpg",
       alt: "Healthy feet resting comfortably",
-      href: "#patient-info",
+      href: "/blogs/understanding-bunions-hallux-valgus",
     },
-  ];
-
-  const additionalAreas = [
     {
+      id: "big-toe-replacement",
       title: "Big toe joint replacement",
-      description: "A joint replacement option for painful big toe arthritis",
-      href: "#patient-info",
+      subtitle: "A joint replacement option for painful big toe arthritis",
+      image: "/images/editorial/big_toe_mobility.jpg",
+      alt: "Smooth pain-free stride showing restored big toe mobility",
+      href: "/blogs/big-toe-joint-arthritis-cheilectomy-fusion-replacement",
     },
     {
+      id: "arthritis-treatment",
       title: "Arthritis treatment",
-      description: "Options for arthritis of the foot and ankle, from non-surgical care to surgery",
-      href: "#patient-info",
+      subtitle: "Non-surgical and surgical options for foot and ankle arthritis",
+      image: "/images/editorial/arthritis_recovery.jpg",
+      alt: "Active walking comfortably along a sunlit park path",
+      href: "/blogs/big-toe-joint-arthritis-cheilectomy-fusion-replacement",
     },
   ];
 
   return (
     <section
       id="expertise"
-      className="py-24 sm:py-32 lg:py-36 bg-white border-t border-[#0A3562]/10"
+      className="lg:min-h-[calc(100vh-84px)] flex flex-col justify-center py-12 sm:py-14 lg:py-8 bg-white border-t border-[#0A3562]/10"
     >
-      <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12">
+      <div className="max-w-7xl w-full mx-auto px-6 sm:px-10 lg:px-12 my-auto">
         {/* Section Header with Right-Aligned Link */}
-        <MotionFade className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16" delay={0.1}>
+        <MotionFade className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 lg:mb-7" delay={0.1}>
           <div className="max-w-xl">
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal tracking-tight text-[#0A3562] leading-[1.15] text-balance mb-3">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.45rem] font-normal tracking-tight text-[#0A3562] leading-[1.12] text-balance mb-1.5">
               Conditions and treatments
             </h2>
-            <p className="text-sm sm:text-base text-[#0A3562]/75 leading-relaxed font-normal">
-              Not sure what is causing your pain? Start with the area that sounds most like your problem.
+            <p className="text-sm text-[#0A3562]/75 leading-relaxed font-normal">
+              Choose the area closest to your problem to learn more.
             </p>
           </div>
 
           <Link
             href="#patient-info"
-            className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0A3562] hover:text-[#038BA3] transition-colors self-start md:self-end pb-1"
+            className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0A3562] hover:text-[#038BA3] transition-colors self-start md:self-end pb-1 shrink-0"
           >
             <span>View all areas of expertise</span>
             <ArrowRight className="w-4 h-4 text-[#038BA3] transition-transform group-hover:translate-x-1" />
           </Link>
         </MotionFade>
 
-        {/* 3 Featured Image-Led Cards */}
-        <MotionStaggerGroup className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10 mb-16">
-          {featuredAreas.map((area) => (
-            <MotionStaggerItem key={area.id}>
+        {/* Balanced 3+2 Larger Image-Led Cards Fitting in One Screen */}
+        <MotionStaggerGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-x-6 gap-y-5 lg:gap-x-8 lg:gap-y-6">
+          {treatmentAreas.map((area, index) => (
+            <MotionStaggerItem
+              key={area.id}
+              className={`lg:col-span-2 ${index === 3 ? "lg:col-start-2" : ""}`}
+            >
               <Link
                 href={area.href}
                 className="group block focus:outline-hidden"
               >
-                {/* Image Container with generous breathing space */}
-                <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-white border border-[#0A3562]/10 mb-5 shadow-xs">
+                {/* Image Container */}
+                <div className="relative h-[190px] sm:h-[175px] lg:h-[160px] xl:h-[180px] w-full rounded-xl overflow-hidden bg-white border border-[#0A3562]/10 mb-2.5 shadow-xs">
                   <Image
                     src={area.image}
                     alt={area.alt}
                     fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 380px"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
                     className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-[#0A3562]/5 group-hover:bg-transparent transition-colors" />
@@ -96,17 +102,17 @@ export default function ExpertiseSection() {
                 {/* Card Meta */}
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <h3 className="font-serif text-xl sm:text-[1.35rem] font-normal text-[#0A3562] group-hover:text-[#038BA3] transition-colors leading-snug">
+                    <h3 className="font-serif text-lg sm:text-[1.2rem] font-normal text-[#0A3562] group-hover:text-[#038BA3] transition-colors leading-snug">
                       {area.title}
                     </h3>
-                    <p className="text-xs sm:text-[13px] text-[#0A3562]/70 font-normal mt-1 leading-relaxed">
+                    <p className="text-xs text-[#0A3562]/70 font-normal mt-0.5 leading-snug">
                       {area.subtitle}
                     </p>
-                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#038BA3] mt-2">
+                    <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#038BA3] mt-1">
                       Learn more
                     </span>
                   </div>
-                  
+
                   <span className="mt-1 text-[#038BA3] transition-transform group-hover:translate-x-1 shrink-0">
                     <ArrowRight className="w-4 h-4" />
                   </span>
@@ -115,30 +121,6 @@ export default function ExpertiseSection() {
             </MotionStaggerItem>
           ))}
         </MotionStaggerGroup>
-
-        {/* Understated Secondary Specialties Row */}
-        <MotionFade className="pt-8 border-t border-[#0A3562]/10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-10" delay={0.2}>
-          {additionalAreas.map((item) => (
-            <Link
-              key={item.title}
-              href={item.href}
-              className="group flex items-start justify-between gap-4 p-4 rounded-xl border border-[#0A3562]/10 hover:border-[#038BA3]/40 transition-colors"
-            >
-              <div>
-                <h3 className="text-sm sm:text-base font-bold text-[#0A3562] group-hover:text-[#038BA3] transition-colors">
-                  {item.title}
-                </h3>
-                <p className="text-xs sm:text-[13px] text-[#0A3562]/70 mt-1">
-                  {item.description}
-                </p>
-              </div>
-              <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#038BA3] shrink-0 mt-0.5">
-                <span>Learn more</span>
-                <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
-              </span>
-            </Link>
-          ))}
-        </MotionFade>
 
       </div>
     </section>

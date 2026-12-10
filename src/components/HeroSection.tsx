@@ -69,7 +69,7 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-[#0A3562] leading-snug">
-                    Over 15 years&apos; experience in orthopaedics
+                    NHS, self-pay and insured patients
                   </p>
                 </div>
               </MotionStaggerItem>
@@ -93,7 +93,7 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-[#0A3562] leading-snug">
-                    NHS, self-pay and insured patients welcome
+                    Clinics at Woodlands Hospital, Darlington
                   </p>
                 </div>
               </MotionStaggerItem>
@@ -116,7 +116,7 @@ export default function HeroSection() {
                 </div>
                 <div>
                   <p className="text-xs font-semibold text-[#0A3562] leading-snug">
-                    Consultant at Woodlands Hospital, Darlington, and University Hospital of North Tees and Hartlepool
+                    NHS consultant, North Tees and Hartlepool
                   </p>
                 </div>
               </MotionStaggerItem>
